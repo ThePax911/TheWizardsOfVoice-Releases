@@ -6,11 +6,15 @@ Choose a wizard, equip four spells and select a map below the wizard on the titl
 
 ## Choose a mode
 
-- **Hollowvault · Co-op dungeon** — Take the two side passages at the blue circle. Each crypt holds a Warden. Defeat both to open the iron gate, then follow the central passage to the Pale Regent. Killing the lich clears the dungeon for everyone. Enemies have more health with a larger party. Choose **Explore solo** to play alone.
-- **Crownfall · Nexus siege** — Players alternate between Azure and Ruby in lobby order, up to three per side. Protect your two spires and your central nexus. Take the outer lanes to destroy both enemy spires, then break the exposed nexus to win. The paired bars show west and east spire health. Once a side loses both spires, its bar shows nexus health. Choose **Practice siege** to face Aster defending the Ruby base.
-- **The Ossuary and Ember Keep · Free for all** — Duel Aster to five eliminations or compete with friends to a score selected by the host.
+- **Hollowvault · Co-op dungeon** — Explore two branching wings from the blue circle. Hold **Tab** for the map, party positions and bosses. Stand inside the green rings beneath floating crystals to heal. Each wing holds a Warden. Defeat both to open the iron gate, then follow the central passage to the Pale Regent. Killing the lich clears the dungeon for everyone. Enemies have more health with a larger party. Choose **Explore solo** to play alone, or add companion bots to fight alongside you.
+- **Crownfall · Nexus siege** — Players alternate between Azure and Ruby in lobby order, up to three per side. Protect your two spires and your central nexus. Take the outer lanes to destroy both enemy spires, then break the exposed nexus to win. The paired bars show west and east spire health. Once a side loses both spires, its bar shows nexus health. Skeleton guards advance in all three lanes. Every 18 seconds each team gets another wave, up to two guards per lane. They engage enemies and can damage exposed objectives.
+- **The Ossuary and Ember Keep · Free for all** — Beat the practice bots to five eliminations or compete with friends to a score selected by the host.
 
-The arrow at the top points toward your nearest objective in Hollowvault and Crownfall. Friendly fire is off in these modes. Defeated wizards respawn, and progress on objectives lasts until the end of the round.
+**Replay a dungeon.** Select Hollowvault below your wizard. Leave **Random seed** empty for a new dungeon or type up to eight digits to repeat a layout. The host can also select **Reroll** in the lobby. Everyone shares the same seed, shown during play. Rematches keep that layout.
+
+**Test with bots.** Click **Solo bots** to cycle from zero to five, then launch practice. Choose five in Crownfall for 3v3. In a hosted lobby use **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. If the lobby is full, a friend who joins replaces a bot. Only humans need to ready up.
+
+The arrow at the top guides you through Hollowvault’s corridors or points toward a Crownfall objective. Friendly fire is off in these modes. Defeated wizards respawn, and progress on objectives lasts until the end of the round.
 
 ## Install and update
 
@@ -51,7 +55,7 @@ For computers on the same network, select **LAN**. The host uses **Copy address*
 
 ### Start a match
 
-The host cycles through all four maps using **Map**. Free-for-all maps also offer 3, 5 or 10 eliminations. Guests select **Ready up**. Changing either rule clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all four maps using **Map**. Free-for-all maps also offer 3, 5 or 10 eliminations. Guests select **Ready up**. Changing rules, bots or the seed clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
@@ -89,7 +93,7 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 |
 | Toggle local spell recognition | M or Enable voice casting |
 | Toggle multiplayer open mic | V or Voice & proximity chat |
-| Show scores | Hold Tab |
+| Show scores and dungeon map | Hold Tab |
 | Menu and options | Escape |
 | Fullscreen | F11 |
 
