@@ -2,7 +2,7 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Choose a wizard, equip four spells and fight in The Ossuary or Ember Keep. Play against Aster in a practice duel or host a match for up to six people. The first wizard with five eliminations wins.
+Choose a wizard, equip four spells and fight in The Ossuary or Ember Keep. Play against Aster in a practice duel or host a match for up to six people. Practice is first to five eliminations. In multiplayer the host chooses the winning score.
 
 ## Install and update
 
@@ -18,9 +18,22 @@ Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
 ## Choose a wizard
 
-Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Ember, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. In **Custom**, press the arrow beside a slot to choose from 12 spells. Picking an equipped spell swaps the slots. Choose an outfit and press **Equip spellbook**. Your choices are saved on this computer.
+Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. In **Custom**, press the arrow beside a slot to choose from 15 spells. Picking an equipped spell swaps the slots. Choose an outfit and press **Equip spellbook**. Your choices are saved on this computer.
 
-The host can switch between The Ossuary and Ember Keep with the Map button. Select Practice duel to fight Aster. For PvP choose Host arena and give the other players your reachable IP address. They choose Join arena and enter it. On a LAN, allow the game through the Windows firewall for your private network if prompted. The game uses UDP 28777. There is no public matchmaking, relay or automatic router setup. Use the same game version on all PCs.
+## Create or join a lobby
+
+1. Choose a class or equip a custom spellbook before joining. Everyone should open the launcher to get the same version.
+2. Select **Create lobby** and share the host's reachable IP address. **Copy address** copies the displayed address. If you have multiple network adapters, use **Next address** to choose the correct one. Friends on your local network can usually use that address.
+3. Friends choose **Join lobby**, enter the address and select **Connect**. Choose **Ready up** once the rules look good.
+4. The host can switch between The Ossuary and Ember Keep and choose 3, 5 or 10 eliminations. Changing either rule clears guests' ready checks. Once all guests are ready, the host selects **Start match**.
+
+Two to six wizards can play. The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to end the current round and let more people join. After a win the host can choose a rematch or reopen the lobby.
+
+Connections go directly to the host over UDP 28777. There is no public matchmaking, relay or automatic router setup. A local address usually works only on the same network. Remote friends need an address reachable from their network.
+
+## Options
+
+Open **Options** on the title screen, in the lobby or from the Escape menu. Adjust master volume, footstep volume, field of view and mouse sensitivity. Switch fullscreen, VSync, reduced flashes, microphone input and voice timing here. The game saves your preferences locally and starts each session with the microphone off.
 
 ## Controls
 
@@ -32,16 +45,16 @@ The host can switch between The Ossuary and Ember Keep with the Map button. Sele
 | Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 |
 | Toggle microphone | M or the microphone button |
 | Show scores | Hold Tab |
-| Menu, voice timing and mouse sensitivity | Escape |
+| Menu and options | Escape |
 | Fullscreen | F11 |
 
 The mic starts off. Enable it at the title screen and say a spell to see the recognition result without casting. In a duel, saying an equipped name immediately casts it along the crosshair or on the caster. The HUD shows the four names and cooldowns. Menus pause solo practice. Network matches continue.
 
-The listener focuses on your four equipped spells. **Fast** can cast from an early recognition result. If you notice unintended casts, press Escape and select **Voice timing** to switch to **Confirmed**. Short alternatives for Ward and Storm are listed below.
+The listener focuses on your four equipped spells. **Fast** can cast from an early recognition result. If you notice unintended casts, press Escape and open **Options** → **Voice timing** to switch to **Confirmed**. Short alternatives for Ward and Storm are listed below.
 
 | Say | Effect |
 | --- | --- |
-| Ember | Explosive fireball with 34 direct damage |
+| Ember | Fast flaming bolt with 34 direct damage and a 2.8-metre blast |
 | Frost Lance | Instant ray with 38 damage and a slow |
 | Ward, Shield, Guard or Barrier | Block all damage for 2.25 seconds |
 | Blink | Move up to 5.35 metres forward, stopping at walls |
@@ -51,8 +64,11 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Nova | Deal 42 damage within five metres and line of sight |
 | Siphon or Drain | Steal up to 24 health from a target within 18 metres |
 | Gust or Wind Blast | Push rivals back and deal 18 damage in a seven-metre cone |
-| Haste or Speed | Clear frost and move 55% faster for four seconds |
+| Haste or Speed | Break roots, clear frost and move 55% faster for four seconds |
 | Meteor | Mark a spot within 18 metres. After 0.9 seconds, deal 58 damage in a 3.75-metre radius |
+| Fireball | Slower, heavier projectile. Deals 52 direct damage with a 4.3-metre blast |
+| Testicular Torsion, Torsion or Twist | Deal 12 damage and root a target for 1.25 seconds. They can still aim and cast |
+| Big Head or Bobble Head | Deal 20 damage and enlarge a rival's head and hat for five seconds. Their hitbox stays the same |
 
 Listener.exe uses the local Windows desktop English speech recognizer and default recording device. It sends spell IDs and status messages over loopback. The game does not record sound to disk or send voice audio to the host. If the mic fails, check Windows microphone permissions for desktop apps, the default input device and an installed English speech pack. Keyboard and mouse casting work with voice disabled.
 
