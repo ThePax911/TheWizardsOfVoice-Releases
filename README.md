@@ -16,6 +16,14 @@ Choose a wizard, equip four spells and select a map below the wizard on the titl
 
 The arrow at the top guides you through Hollowvault’s corridors or points toward a Crownfall objective. Friendly fire is off in these modes. Defeated wizards respawn, and progress on objectives lasts until the end of the round.
 
+## Break cover and throw rivals
+
+**Try Gust in the Ossuary.** Line up a rival with a crate stack behind them. A hard collision can break the crate and the barrel on top. The throw adds no extra health damage. You can aim and cast while airborne. Ward and spawn protection block throws, and landing gives you a brief break from further launches.
+
+**Use cover while it lasts.** Crates, barrels, bookcases, lecterns, chests, coffins and Crownfall’s low outer-lane barricades can break. Look for cracks after a hit. A single Fireball weakens a fresh stone barricade enough for a Volley bolt to finish the job. A solid obstacle can shield you from the blast that destroys it. Afterward, players, bots and spells can use the opening.
+
+Fire spells leave cooling scorch marks. The marks and debris are harmless. Broken cover stays gone until the next round, including if you reconnect. Dungeon gates and siege objectives keep their usual rules.
+
 ## Install and update
 
 1. Save **WizardsLauncher.exe** somewhere you can find it again.
@@ -111,12 +119,12 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Volley | Fire five bolts dealing 15 damage each |
 | Mend | Restore up to 32 health |
 | Storm, Lightning or Thunder | Deal 31 damage and arc for 22 to a nearby enemy |
-| Nova | Deal 42 damage within five metres and line of sight |
+| Nova | Deal 42 damage and throw visible rivals within five metres away from you |
 | Siphon or Drain | Steal up to 24 health from a target within 18 metres |
-| Gust or Wind Blast | Push rivals back and deal 18 damage in a seven-metre cone |
+| Gust or Wind Blast | Launch rivals the farthest and deal 18 damage in a seven-metre cone |
 | Haste or Speed | Break roots, clear frost and move 55% faster for four seconds |
-| Meteor | Mark a spot within 18 metres. After 0.9 seconds, deal 58 damage in a 3.75-metre radius |
-| Fireball | Slower, heavier projectile. Deals 52 direct damage with a 4.3-metre blast |
+| Meteor | Mark a spot within 18 metres. After 0.9 seconds, deal 58 damage and toss rivals high in a 3.75-metre radius |
+| Fireball | Deal 52 direct damage with a 4.3-metre blast. Direct hits and close explosions launch rivals |
 | Testicular Torsion, Torsion or Twist | Deal 12 damage and root a target for 1.25 seconds. They can still aim and cast |
 | Big Head or Bobble Head | Deal 20 damage and enlarge a rival's head and hat for five seconds. Their hitbox stays the same |
 
