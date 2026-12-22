@@ -4,25 +4,38 @@
 
 Choose a wizard, equip four spells and select a map below the wizard on the title screen. Play solo or host a lobby for up to six people.
 
-## Choose a mode
+## Choose an arena
 
-- **Hollowvault · Co-op dungeon** — Explore two branching wings from the blue circle. Hold **Tab** for the map, party positions and bosses. Stand inside the green rings beneath floating crystals to heal. Each wing holds a Warden. Defeat both to open the iron gate, then follow the central passage to the Pale Regent. Killing the lich clears the dungeon for everyone. Enemies have more health with a larger party. Choose **Explore solo** to play alone, or add companion bots to fight alongside you.
-- **Crownfall · Nexus siege** — Players alternate between Azure and Ruby in lobby order, up to three per side. Protect your two spires and your central nexus. Take the outer lanes to destroy both enemy spires, then break the exposed nexus to win. The paired bars show west and east spire health. Once a side loses both spires, its bar shows nexus health. Skeleton guards advance in all three lanes. Every 18 seconds each team gets another wave, up to two guards per lane. They engage enemies and can damage exposed objectives.
-- **The Ossuary and Ember Keep · Free for all** — Beat the practice bots to five eliminations or compete with friends to a score selected by the host.
+Every arena is a free-for-all. The first wizard to reach the score limit wins. Solo practice goes to five eliminations. A lobby host can choose 3, 5 or 10.
 
-**Replay a dungeon.** Select Hollowvault below your wizard. Leave **Random seed** empty for a new dungeon or type up to eight digits to repeat a layout. The host can also select **Reroll** in the lobby. Everyone shares the same seed, shown during play. Rematches keep that layout.
+- **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
+- **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
+- **The Ossuary** and **Ember Keep** are smaller arenas with pillars, narrow sightlines and breakable cover.
 
-**Test with bots.** Click **Solo bots** to cycle from zero to five, then launch practice. Choose five in Crownfall for 3v3. In a hosted lobby use **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. If the lobby is full, a friend who joins replaces a bot. Only humans need to ready up.
+**Test with bots.** Select **Solo bots** to cycle from zero to five. Choose zero to practise movement. In a hosted lobby, use **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. If the lobby is full, a friend joining replaces a bot. Only humans need to ready up.
 
-The arrow at the top guides you through Hollowvault’s corridors or points toward a Crownfall objective. Friendly fire is off in these modes. Defeated wizards respawn, and progress on objectives lasts until the end of the round.
+## Movement
+
+- **Bunny hop.** Hold a movement key and Space to keep jumping. Carry your speed into the next landing, then steer in the air. The meter above your health shows your speed and hop chain.
+- **Wall run.** Run nearly parallel to a long wall and hold Space as you come alongside it. Follow the glowing markings in the new arenas. Release Space during the run to kick away and gain height. Touch down before the next wall run.
+- **Jump pads.** Run onto a mint-green circle. Follow the arrows or steer in the air. You can cast during the launch.
+- **Frost Lance** stops wall runs. **Testicular Torsion** roots the target. Knockback interrupts a run. Turn off **Shake** in Options to disable the camera lean.
+
+## Arena herald
+
+A precise hit to the head with Frost Lance, Ember, a Volley bolt or the first hit of Storm earns **Crown Splitter**. Only the shooter hears this call. Splash damage and blocked hits don't count. Headshots keep the spell's normal damage.
+
+Everyone hears **First Offering** for the first elimination, unless a headshot takes priority. Chain eliminations within 5.5 seconds of the previous kill without dying. The herald calls **Double Banishment**, **Triple Banishment**, **Arcane Massacre** and **Archmage** for two through five kills. One blast can earn several kills. Only its highest award plays.
+
+Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. Each PC generates its lines locally with an installed Windows speech voice, so voices can vary. The callouts still appear on screen if no voice is available.
 
 ## Break cover and throw rivals
 
 **Try Gust in the Ossuary.** Line up a rival with a crate stack behind them. A hard collision can break the crate and the barrel on top. The throw adds no extra health damage. You can aim and cast while airborne. Ward and spawn protection block throws, and landing gives you a brief break from further launches.
 
-**Use cover while it lasts.** Crates, barrels, bookcases, lecterns, chests, coffins and Crownfall’s low outer-lane barricades can break. Look for cracks after a hit. A single Fireball weakens a fresh stone barricade enough for a Volley bolt to finish the job. A solid obstacle can shield you from the blast that destroys it. Afterward, players, bots and spells can use the opening.
+**Use cover while it lasts.** Crates, barrels, bookcases, lecterns and Sunforge’s low barricades can break. Look for cracks after a hit. A single Fireball weakens a fresh stone barricade enough for a Volley bolt to finish the job. A solid obstacle can shield you from the blast that destroys it. Afterward, players, bots and spells can use the opening.
 
-Fire spells leave cooling scorch marks. The marks and debris are harmless. Broken cover stays gone until the next round, including if you reconnect. Dungeon gates and siege objectives keep their usual rules.
+Fire spells leave cooling scorch marks. The marks and debris are harmless. Broken cover stays gone until the next round, including if you reconnect.
 
 ## Install and update
 
@@ -63,7 +76,7 @@ For computers on the same network, select **LAN**. The host uses **Copy address*
 
 ### Start a match
 
-The host cycles through all four maps using **Map**. Free-for-all maps also offer 3, 5 or 10 eliminations. Guests select **Ready up**. Changing rules, bots or the seed clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all four maps using **Map**. Set the score limit to 3, 5 or 10 eliminations. Guests select **Ready up**. Changing maps, bots or the score limit clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
@@ -97,12 +110,14 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Action | Input |
 | --- | --- |
 | Move and jump | WASD and Space |
+| Chain jumps or wall run | Hold Space while moving |
+| Kick off a wall | Release Space during a wall run |
 | Walk more quietly | Hold Shift while moving |
 | Aim | Mouse |
 | Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 |
 | Toggle local spell recognition | M or Enable voice casting |
 | Toggle multiplayer open mic | V or Voice & proximity chat |
-| Show scores and dungeon map | Hold Tab |
+| Show scores | Hold Tab |
 | Menu and options | Escape |
 | Fullscreen | F11 |
 
