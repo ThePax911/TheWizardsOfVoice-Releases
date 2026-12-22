@@ -69,15 +69,16 @@ Hold **Tab** to see ping to the host. The number beside **Jitter** shows how muc
 
 **V** toggles open mic in multiplayer. **M** toggles local spell recognition. Turn both on to cast spells and let friends hear you shouting them. Both start off. With open mic on, you share ordinary speech and any other sounds the microphone picks up. No button needs to be held.
 
-- In the lobby, everyone can hear you. In a match, voices come from the wizard’s position and fade out by 18 metres. Eliminated wizards cannot speak or listen until they respawn.
+- In the lobby, everyone can hear you. In a match, voices come from the wizard’s position and fade out by 36 metres. Eliminated wizards cannot speak or listen until they respawn.
 - The game shows **Speaking** when sending sound. Open mic stays on in the in-game menu, pauses when the window loses focus and resets when you leave or disconnect. Check the indicator before talking.
-- Under **Options → Voice & proximity chat**, adjust **Player voices**, mute individual players, or enable open mic and click **Measure room noise**. Stay quiet for two seconds. Speech transmission pauses while the game sets the noise gate. Lower the gate if words get cut off. Headphones help prevent feedback.
+- Under **Options → Voice & proximity chat**, adjust **Player voices** from 0 to 200%, mute individual players, or enable open mic and click **Measure room noise**. Stay quiet for two seconds. Speech transmission pauses while the game sets the noise gate. Lower the gate if words get cut off. Headphones help prevent feedback.
+- Quiet speakers get an automatic boost. Arena sounds dip briefly while someone nearby is speaking. Start at 100% and raise **Player voices** if you need more.
 - The host receives and routes game audio, including speech from players beyond the host’s listening range. Play with people you trust. The game keeps short audio buffers in memory and does not save recordings. Other participants can record what they hear.
 - For a custom spell phrase, click the spell name to cycle through your four slots. Enter a unique phrase such as “crystal wall” for Ward, then click **Save phrase**. The original words still work. Clear the field and save to remove the extra phrase. These phrases stay on your PC.
 
 ## Combat feedback
 
-Gold hit marks show damage dealt. A red KO confirms an elimination. Cyan means a spell was blocked. Curved indicators point toward the attacker. The feed at the top right shows the caster, spell icon and defeated wizard. **Shake** can be disabled independently, and **Low flash** also disables shake.
+Gold hit marks show damage dealt. A heavy hit makes the target flinch and adds a low thump. A glass chime and red KO mark an elimination. A cyan ripple and parry sound indicate a block. When you take damage, the amber part of your health bar shows how much you just lost. Curved indicators point toward the attacker. The feed at the top right shows the caster, spell icon and defeated wizard. **Shake** can be disabled independently, and **Low flash** also disables shake.
 
 ## Options
 
