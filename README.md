@@ -22,14 +22,30 @@ Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward a
 
 ## Create or join a lobby
 
-1. Choose a class or equip a custom spellbook before joining. Everyone should open the launcher to get the same version.
-2. Select **Create lobby** and share the host's reachable IP address. **Copy address** copies the displayed address. If you have multiple network adapters, use **Next address** to choose the correct one. Friends on your local network can usually use that address.
-3. Friends choose **Join lobby**, enter the address and select **Connect**. Choose **Ready up** once the rules look good.
-4. The host can switch between The Ossuary and Ember Keep and choose 3, 5 or 10 eliminations. Changing either rule clears guests' ready checks. Once all guests are ready, the host selects **Start match**.
+Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. Two to six wizards can play.
 
-Two to six wizards can play. The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to end the current round and let more people join. After a win the host can choose a rematch or reopen the lobby.
+### Internet with a room code
 
-Connections go directly to the host over UDP 28777. There is no public matchmaking, relay or automatic router setup. A local address usually works only on the same network. Remote friends need an address reachable from their network.
+1. The host chooses **Create lobby → Internet** and selects **Copy lobby code**. Share the eight characters privately with friends.
+2. Guests choose **Join lobby → Internet**, paste the code and select **Connect**. Capitalization, the dash and spaces are optional.
+
+No account, IP entry or router change is needed. Anyone with the code can try to join while the lobby is open. It expires when the host leaves. [Atyha](https://godotengine.org/asset-library/asset/5646) uses public signaling services to arrange a direct WebRTC connection. Peers can see each other’s network addresses. Play with trusted friends. If a network blocks direct connections or you want relayed play, use Steam.
+
+### Steam with invites or a code
+
+1. Sign in to Steam on each PC and keep the game open. Select **Create lobby → Steam** on the host and **Join lobby → Steam** on guests. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
+2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Connect** in the game. If the invitation does not arrive, use **Copy code** and paste the full **S-** code on the Steam join screen.
+3. Keep Steam running. This friends-only test uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch The Wizards of Voice from its own launcher before accepting an invite.
+
+### LAN with a direct address
+
+For computers on the same network, select **LAN**. The host uses **Copy address**. If several addresses are shown, choose the one on the same network with **Next address**. Guests paste it and select **Connect**. LAN uses UDP 28777.
+
+### Start a match
+
+The host can switch between The Ossuary and Ember Keep and choose 3, 5 or 10 eliminations. Guests select **Ready up**. Changing either rule clears guest readiness. Once all guests are ready, the host selects **Start match**.
+
+The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
 ## Options
 
