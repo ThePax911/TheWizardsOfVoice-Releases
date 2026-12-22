@@ -47,9 +47,29 @@ The host can switch between The Ossuary and Ember Keep and choose 3, 5 or 10 eli
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
+### Lost a connection?
+
+If your connection drops during a match, use **Reconnect** on the title screen in the same running game. The host holds your seat for 45 seconds after detecting the disconnect. Rejoining restores your health, score and spellbook. The host needs to keep that round running. A closed host, rematch or reopened lobby ends the reservation. You can join a reopened lobby with its regular code.
+
+Hold **Tab** to see ping to the host. The number beside **Jitter** shows how much that delay varies. A connection warning means that recent updates from the host are missing.
+
+## Open mic and voice casting
+
+**V** toggles open mic in multiplayer. **M** toggles local spell recognition. Turn both on to cast spells and let friends hear you shouting them. Both start off. With open mic on, you share ordinary speech and any other sounds the microphone picks up. No button needs to be held.
+
+- In the lobby, everyone can hear you. In a match, voices come from the wizard’s position and fade out by 18 metres. Eliminated wizards cannot speak or listen until they respawn.
+- The game shows **Speaking** when sending sound. Open mic stays on in the in-game menu, pauses when the window loses focus and resets when you leave or disconnect. Check the indicator before talking.
+- Under **Options → Voice & proximity chat**, adjust **Player voices**, mute individual players, or enable open mic and click **Measure room noise**. Stay quiet for two seconds. Speech transmission pauses while the game sets the noise gate. Lower the gate if words get cut off. Headphones help prevent feedback.
+- The host receives and routes game audio, including speech from players beyond the host’s listening range. Play with people you trust. The game keeps short audio buffers in memory and does not save recordings. Other participants can record what they hear.
+- For a custom spell phrase, click the spell name to cycle through your four slots. Enter a unique phrase such as “crystal wall” for Ward, then click **Save phrase**. The original words still work. Clear the field and save to remove the extra phrase. These phrases stay on your PC.
+
+## Combat feedback
+
+Gold hit marks show damage dealt. A red KO confirms an elimination. Cyan means a spell was blocked. Curved indicators point toward the attacker. The feed at the top right shows the caster, spell icon and defeated wizard. **Shake** can be disabled independently, and **Low flash** also disables shake.
+
 ## Options
 
-Open **Options** on the title screen, in the lobby or from the Escape menu. Adjust master volume, footstep volume, field of view and mouse sensitivity. Switch fullscreen, VSync, reduced flashes, microphone input and voice timing here. The game saves your preferences locally and starts each session with the microphone off.
+Open **Options** on the title screen, in the lobby or from the Escape menu. Adjust master volume, footstep volume, field of view and mouse sensitivity. Switch fullscreen, VSync, low flash and camera shake here. Voice timing and chat controls are in **Voice & proximity chat**. The game saves your preferences locally and starts each session with the microphone off.
 
 ## Controls
 
@@ -59,14 +79,15 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Walk more quietly | Hold Shift while moving |
 | Aim | Mouse |
 | Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 |
-| Toggle microphone | M or the microphone button |
+| Toggle local spell recognition | M or Enable voice casting |
+| Toggle multiplayer open mic | V or Voice & proximity chat |
 | Show scores | Hold Tab |
 | Menu and options | Escape |
 | Fullscreen | F11 |
 
-The mic starts off. Enable it at the title screen and say a spell to see the recognition result without casting. In a duel, saying an equipped name immediately casts it along the crosshair or on the caster. The HUD shows the four names and cooldowns. Menus pause solo practice. Network matches continue.
+Enable voice casting at the title screen and say a spell to see the recognition result without casting. In a duel, saying an equipped name immediately casts it along the crosshair or on the caster. The HUD shows the four names and cooldowns. Menus pause solo practice. Network matches continue.
 
-The listener focuses on your four equipped spells. **Fast** can cast from an early recognition result. If you notice unintended casts, press Escape and open **Options** → **Voice timing** to switch to **Confirmed**. Short alternatives for Ward and Storm are listed below.
+The listener focuses on your four equipped spells. **Fast** can cast from an early recognition result. If you notice unintended casts, press Escape and open **Options** → **Voice & proximity chat** → **Voice timing** to switch to **Confirmed**. Short alternatives for Ward and Storm are listed below.
 
 | Say | Effect |
 | --- | --- |
@@ -86,7 +107,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Testicular Torsion, Torsion or Twist | Deal 12 damage and root a target for 1.25 seconds. They can still aim and cast |
 | Big Head or Bobble Head | Deal 20 damage and enlarge a rival's head and hat for five seconds. Their hitbox stays the same |
 
-Listener.exe uses the local Windows desktop English speech recognizer and default recording device. It sends spell IDs and status messages over loopback. The game does not record sound to disk or send voice audio to the host. If the mic fails, check Windows microphone permissions for desktop apps, the default input device and an installed English speech pack. Keyboard and mouse casting work with voice disabled.
+Listener.exe uses the local Windows desktop English speech recognizer and default recording device. It sends spell IDs, input levels and status messages over loopback. Only the separate open mic feature transmits speech to the host. If the mic fails, check Windows microphone permissions for desktop apps, the default input device and an installed English speech pack. Keyboard and mouse casting work with voice disabled.
 
 ## Credits
 
