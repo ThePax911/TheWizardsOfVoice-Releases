@@ -6,13 +6,19 @@ Choose a wizard, equip four spells and select a map below the wizard on the titl
 
 ## Choose an arena
 
-Every arena is a free-for-all. The first wizard to reach the score limit wins. Solo practice goes to five eliminations. A lobby host can choose 3, 5 or 10.
+Every arena is a free-for-all. The first wizard to reach the score limit wins. Quick practice goes to five eliminations. Choose **Custom game** to set your own rules.
 
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
 - **The Ossuary** and **Ember Keep** are smaller arenas with pillars, narrow sightlines and breakable cover.
 
-**Test with bots.** Select **Solo bots** to cycle from zero to five. Choose zero to practise movement. In a hosted lobby, use **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. If the lobby is full, a friend joining replaces a bot. Only humans need to ready up.
+## Set up a custom game
+
+1. Choose **Custom game** on the title screen and select an arena.
+2. Use the sliders or the − and + buttons to pick **0–5 bots**, **1–50 kills to win** and a **1–8 second respawn delay**.
+3. Choose **Play solo** to start immediately or **Host lobby** to invite friends over Internet, Steam or LAN. A rematch keeps the rules and resets scores.
+
+For a quick warm-up, set **Solo bots** on the title screen and select **Practice**. Choose zero to practise movement alone. In a lobby, the host can **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. A friend who joins a full lobby replaces a bot. Only human guests need to ready up.
 
 ## Movement
 
@@ -23,11 +29,11 @@ Every arena is a free-for-all. The first wizard to reach the score limit wins. S
 
 ## Arena herald
 
-A precise hit to the head with Frost Lance, Ember, a Volley bolt or the first hit of Storm earns **Crown Splitter**. Only the shooter hears this call. Splash damage and blocked hits don't count. Headshots keep the spell's normal damage.
+Aim for the head with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Ember, a Volley bolt or the first hit of Storm to earn **Crown Splitter**. Both targets of a Rail Spike can qualify, and a Ricochet can score after a bounce. Only the shooter hears this call. Splash damage and blocked hits don't count. Headshots keep the spell's normal damage.
 
 Everyone hears **First Offering** for the first elimination, unless a headshot takes priority. Chain eliminations within 5.5 seconds of the previous kill without dying. The herald calls **Double Banishment**, **Triple Banishment**, **Arcane Massacre** and **Archmage** for two through five kills. One blast can earn several kills. Only its highest award plays.
 
-Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. Each PC generates its lines locally with an installed Windows speech voice, so voices can vary. The callouts still appear on screen if no voice is available.
+Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. The herald now speaks in a deeper register. Each PC generates the lines locally with an installed Windows speech voice, so voices can vary. The callouts still appear on screen if no voice is available.
 
 ## Break cover and throw rivals
 
@@ -51,11 +57,11 @@ Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
 ## Choose a wizard
 
-Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. In **Custom**, press the arrow beside a slot to choose from 15 spells. Picking an equipped spell swaps the slots. Choose an outfit and press **Equip spellbook**. Your choices are saved on this computer.
+Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. In **Custom**, press the arrow beside a slot to choose from 18 spells. Picking an equipped spell swaps the slots. Choose an outfit and press **Equip spellbook**. Your choices are saved on this computer.
 
 ## Create or join a lobby
 
-Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. Two to six wizards can play.
+Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. Hosts can also reach the connection choices from **Custom game → Host lobby**. Two to six wizards can play.
 
 ### Internet with a room code
 
@@ -76,7 +82,7 @@ For computers on the same network, select **LAN**. The host uses **Copy address*
 
 ### Start a match
 
-The host cycles through all four maps using **Map**. Set the score limit to 3, 5 or 10 eliminations. Guests select **Ready up**. Changing maps, bots or the score limit clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all four maps using **Map**. Use − and + to set the target from 1 to 50 kills, or click the target to cycle through 3, 5 and 10. Guests select **Ready up**. Changing maps, bots or the score limit clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
@@ -129,6 +135,9 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | --- | --- |
 | Ember | Fast flaming bolt with 34 direct damage and a 2.8-metre blast |
 | Frost Lance | Instant ray with 38 damage and a slow |
+| Laser, Laser Beam or Sun Ray | Hit the first wizard instantly for 32 damage. Cooldown of 1.25 seconds |
+| Rail Spike, Rail or Spike | Pierce one wizard to hit a second in line for 55 damage each. Ward, spawn protection and cover stop the spike |
+| Ricochet, Bank Shot or Rebound | Deal 36 damage directly or bounce once off a solid surface. Breakable cover absorbs the shot |
 | Ward, Shield, Guard or Barrier | Block all damage for 2.25 seconds |
 | Blink | Move up to 5.35 metres forward, stopping at walls |
 | Volley | Fire five bolts dealing 15 damage each |
