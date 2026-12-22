@@ -2,7 +2,15 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Choose a wizard, equip four spells and fight in The Ossuary or Ember Keep. Play against Aster in a practice duel or host a match for up to six people. Practice is first to five eliminations. In multiplayer the host chooses the winning score.
+Choose a wizard, equip four spells and select a map below the wizard on the title screen. Play solo or host a lobby for up to six people.
+
+## Choose a mode
+
+- **Hollowvault · Co-op dungeon** — Take the two side passages at the blue circle. Each crypt holds a Warden. Defeat both to open the iron gate, then follow the central passage to the Pale Regent. Killing the lich clears the dungeon for everyone. Enemies have more health with a larger party. Choose **Explore solo** to play alone.
+- **Crownfall · Nexus siege** — Players alternate between Azure and Ruby in lobby order, up to three per side. Protect your two spires and your central nexus. Take the outer lanes to destroy both enemy spires, then break the exposed nexus to win. The paired bars show west and east spire health. Once a side loses both spires, its bar shows nexus health. Choose **Practice siege** to face Aster defending the Ruby base.
+- **The Ossuary and Ember Keep · Free for all** — Duel Aster to five eliminations or compete with friends to a score selected by the host.
+
+The arrow at the top points toward your nearest objective in Hollowvault and Crownfall. Friendly fire is off in these modes. Defeated wizards respawn, and progress on objectives lasts until the end of the round.
 
 ## Install and update
 
@@ -43,7 +51,7 @@ For computers on the same network, select **LAN**. The host uses **Copy address*
 
 ### Start a match
 
-The host can switch between The Ossuary and Ember Keep and choose 3, 5 or 10 eliminations. Guests select **Ready up**. Changing either rule clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all four maps using **Map**. Free-for-all maps also offer 3, 5 or 10 eliminations. Guests select **Ready up**. Changing either rule clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
@@ -85,7 +93,7 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Menu and options | Escape |
 | Fullscreen | F11 |
 
-Enable voice casting at the title screen and say a spell to see the recognition result without casting. In a duel, saying an equipped name immediately casts it along the crosshair or on the caster. The HUD shows the four names and cooldowns. Menus pause solo practice. Network matches continue.
+Enable voice casting at the title screen and say a spell to see the recognition result without casting. In a match, saying an equipped name immediately casts it along the crosshair or on the caster. The HUD shows the four names and cooldowns. Menus pause solo practice. Network matches continue.
 
 The listener focuses on your four equipped spells. **Fast** can cast from an early recognition result. If you notice unintended casts, press Escape and open **Options** → **Voice & proximity chat** → **Voice timing** to switch to **Confirmed**. Short alternatives for Ward and Storm are listed below.
 
