@@ -8,7 +8,11 @@ Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** t
 
 Select **Practice → Castle** and set bots to zero for a tour. The name under the top left of your screen tells you where you are. In multiplayer, choose Castle when hosting a custom game.
 
-**Aim at a turquoise ring and press F** to use the Soul Chain. It pulls you up to 23 metres, works in midair and recharges in three seconds. Keep moving as the chain releases. You can cast on the way up. Walls stop you and Torsion interrupts a pull. The chain is a Castle movement action available even in voice-only games.
+**Aim at a turquoise ring within 23 metres.** Soul Chain works in midair and recharges in three seconds. You can cast during the ride, even in voice-only games. Walls stop the chain. Torsion and knockback interrupt it.
+
+- **Tap F** for a direct pull with a small boost at the end. Try the ring at the bell tower for a quick climb.
+- **Hold F** to swing, steer with WASD and **release F** to launch. Release near the bottom of the arc for speed or on the upswing for height. If you keep holding, the chain lets go automatically.
+- For a longer swing, look for the four high **double rings** above the courtyard. From the ramparts, aim at the closest double ring, hold F and W, then release F as you pass underneath.
 
 - Cross the **ramparts** or knock out a gold-marked span. The outer launch pads bring you back up from the graveyard.
 - Climb the west ramps into the **Grand library**. Break through the shelves or drop down the central opening into the **Dungeon**. Break the wooden gates, or ride the pad up through the opening.
@@ -48,7 +52,7 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 
 Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Multiplayer → Host / Custom game**.
 
-- **Castle** has a library, dungeon, chapel, high bell tower and eleven Soul Chain rings.
+- **Castle** has a library, dungeon, chapel, high bell tower and fifteen Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
 - **The Ossuary** and **Ember Keep** are smaller arenas with pillars, narrow sightlines and breakable cover.
@@ -68,7 +72,8 @@ Choose **Practice** and select zero bots for a quiet arena or up to five opponen
 ## Movement
 
 - **Bunny hop.** Hold a movement key and Space to keep jumping. Carry your speed into the next landing, then steer in the air. The meter above your health shows your speed and hop chain.
-- **Wall run.** Run nearly parallel to a long wall and hold Space as you come alongside it. Follow the glowing markings in the new arenas. Release Space during the run to kick away and gain height. Touch down before the next wall run.
+- **Wall run.** Hold Space and move alongside a wall to run across it. Move straight into the wall or a tall column to run up it. The gold bar above your health shows how much time you have left.
+- **Wall jump.** Release Space to kick off. Turn toward the next wall or pillar and hold Space again before you reach it. You can return to the first wall once you catch a different one. Try bouncing between the pillars under the bell tower.
 - **Jump pads.** Run onto a mint-green circle. Hold Space and a movement key through launch and landing to carry your hop chain onto the upper deck. You can cast during the launch.
 - **Frost Lance** stops wall runs. **Testicular Torsion** roots the target. Knockback interrupts a run. Turn off **Shake** in Options to disable the camera lean.
 
@@ -161,8 +166,9 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Action | Input |
 | --- | --- |
 | Move and jump | WASD and Space |
-| Chain jumps or wall run | Hold Space while moving |
-| Kick off a wall | Release Space during a wall run |
+| Chain jumps or run up or along a wall | Hold Space while moving |
+| Kick off a wall or column | Release Space during a wall run |
+| Soul Chain in Castle | Aim at a ring, tap F to pull or hold F to swing and release to launch |
 | Walk more quietly | Hold Shift while moving |
 | Aim | Mouse |
 | Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 unless Voice only is selected |
