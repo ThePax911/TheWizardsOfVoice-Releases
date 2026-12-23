@@ -4,11 +4,22 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.20.0 · Blood and Ashes
+## v0.21.0 · The Gauntlets
 
-**Everyone should start the launcher before joining.** This update includes Arcane Chaos and changes how matches synchronise. Choose **Practice** or **Host game** and select a mode across the top. The AI button changes difficulty.
+**Everyone should start the launcher before joining.** Open **Practice → Race** or **Host game → Race** to choose a course. Hosts can also switch tracks in the lobby. Try three Apprentice bots first.
 
-**Race** is movement only. Try three Apprentice bots first. Run the outer track of Shattered Archive and cross the eight gold hoops in order. Hold Space to chain jumps, kick off walls or use **F** to launch from a turquoise ring. A fall sends you to your last gate. Every heat starts with a three-second countdown. When everyone except one racer finishes, the last racer drops out. At 42 seconds, the fewest completed gates loses, with distance to the next gate breaking ties. Keep winning heats until only one racer remains.
+- **Gallows Run** takes you over moonlit towers, narrow beams and broken causeways. Follow 16 gates over roughly 494 m. The limit is 110 seconds per heat.
+- **Cinder Crucible** climbs above molten rock through 18 gates over roughly 626 m. You have 135 seconds per heat.
+
+Race is movement only. Cross the gold hoops in order. Floor arrows show the exit and red marks on the map indicate hazards. Jump the striped gaps and spike plates, and wait for a blade to swing clear or dodge to the opposite edge. Hold **Space** to chain jumps or run on a wall. Hold **F** at a turquoise ring to swing. A fall or trap sends you back to your last gate.
+
+Each heat starts with a three-second countdown. When everyone except one racer qualifies, the last racer drops out. At the time limit, the racer with the fewest completed gates loses. Distance to the next gate breaks ties. Keep qualifying until you're the last wizard standing.
+
+**Shattered Archive** is now a two-storey combat library. Look for the floating book above the split reading room. Cross a lower bridge for a quick fight, take the side ramps up to the galleries, or fight through the stacks and flank around the ends. Destroying a bridge on one floor leaves the other floor open.
+
+**Crown Splitter** now requires a killing headshot. A rapid multi-kill takes priority. Headshots still deal 1.5× damage.
+
+### Other modes
 
 **Last Standing** gives you one life per round. Stay inside the red ring as it closes. The last survivor wins a round. At 65 seconds, remaining health decides the round, with distance to the centre breaking ties. Set a target of one to five rounds. In both elimination modes, click while spectating to follow another survivor.
 
@@ -16,13 +27,12 @@ Select **Host game → Create lobby code** and send the code to your friends. Th
 
 **Domination** awards a point for every second you control the gold circle alone. A rival in the circle stops the clock. Follow the marker to a new location every 22 seconds. On Castle, fight through the library, chapel, dungeon and bell tower.
 
-### Three new arenas
+### Other arenas
 
-- **Shattered Archive** has moving platforms, four breakable bridges and a permanent outside route. Swing across the void or take the long way around.
 - **Blood Cathedral** has stained-glass walls you can shoot through, side galleries and three hanging chandeliers. Shoot one down and get outside the warning circle.
 - **Alchemist’s Foundry** has molten channels, lifts and launch pads. Shoot valves to launch rivals or hit a banded keg for a heavier blast. A wizard who knocks someone into a hazard gets up to four seconds of kill credit.
 
-After a match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race always uses the Archive circuit.
+After a match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race rematches stay on the chosen track.
 
 **Skyfall**, **Soul Reaper** and **Wall Wraith** reward airborne, swinging and wall-running kills. They appear on screen. Record optional local takes in the voice booth. Ember, Volley, Fireball and Meteor use a new pixel-art flame, with turquoise projectiles on Ward returns.
 
@@ -173,7 +183,7 @@ Choose **Practice** and select up to five bots. Crown and Teams need at least on
 
 ## Arena herald
 
-Aim for the head with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Ember, a Volley bolt or the first hit of Storm to earn **Crown Splitter**. Both targets of a Rail Spike can qualify, and a Ricochet can score after a bounce. Only the shooter hears this call. Splash damage and blocked hits don't count. Direct headshots deal **1.5× damage**, rounded to the nearest point. Laser hits for 48 and Rail Spike for 83. Storm’s secondary arc keeps its normal damage.
+Land a killing headshot with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Ember, a Volley bolt or the first hit of Storm to earn **Crown Splitter**. Both targets of a Rail Spike can qualify, and a Ricochet can score after a bounce. Only the shooter hears this call. Splash damage and blocked hits don't count. Direct headshots deal **1.5× damage**, rounded to the nearest point. Laser hits for 48 and Rail Spike for 83. Storm’s secondary arc keeps its normal damage.
 
 Everyone hears **First Offering** for the first elimination, unless a headshot takes priority. Chain eliminations within 5.5 seconds of the previous kill without dying. The herald calls **Double Banishment**, **Triple Banishment**, **Arcane Massacre** and **Archmage** for two through five kills. One blast can earn several kills. Only its highest award plays.
 
