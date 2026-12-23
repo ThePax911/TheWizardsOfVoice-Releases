@@ -4,6 +4,15 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.25.0 · Open Lobbies
+
+Run the launcher on every PC before you play together. The new lobby rules require the same version.
+
+- **Lobby browser** on the main menu lists open **Internet** and **Steam** games in separate tabs. Filter by mode, check the arena, target, casting rules and bots, then select **Join**. The count out of six shows human players. Joining a full roster replaces a bot.
+- **Host game → Internet code** starts on **Code only**. Choose **Public lobby → Host public game** to share the code with everyone browsing. Internet games connect directly and can reveal your IP address to other players. Use Steam for relayed play.
+- **Switch modes in the lobby** with the seven buttons above the roster. The host keeps the group and code together. Guests must ready up again. Race disables spells. Returning from Spell Roulette restores everyone's chosen spellbook.
+- During a match the room leaves the browser. The host can use **Return everyone to lobby** to change modes and reopen the room. Listings can take a few seconds to appear or clear. Use **Refresh** if a game has just closed.
+
 ## v0.24.0 · Arcane Velocity
 
 **Everyone should run the launcher before playing together.** The Wizards of Voice is now **Wizard Tournament: Arcane Velocity**. Existing launchers still update the game. Download the current launcher above if you want the new title on the launcher itself. The game keeps the original install filenames and save folder so your wizard, settings, recorded lines and match history stay with you.
@@ -195,7 +204,7 @@ Choose your arena and mode in **Practice** or **Host game**.
 
 1. Select **Host game** and choose a mode and arena.
 2. Pick **0–5 bots**, a target of **1–50 kills** or **10–180 crown seconds** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
-3. Keep **Internet code** for direct play with friends, or pick **LAN** on a shared network. **Steam** offers **Invite only**, **Friends** and **Public**. Public games appear under **Join game → Public games**.
+3. Keep **Internet code → Code only** for direct play with friends, or pick **LAN** on a shared network. **Steam** offers **Invite only**, **Friends** and **Public**. To find a public room, choose **Lobby browser → Internet** or **Lobby browser → Steam**.
 4. Select **Casting** to switch between voice plus keys and **Voice only**. Voice only disables manual spell buttons for every human player. Bots still cast. Each player must enable recognition with **M** or **Enable voice casting**. Open mic chat stays separate.
 5. Choose **Create lobby code**, **Host on LAN** or **Host on Steam**. Once guests are ready, select **Start match**.
 
@@ -259,7 +268,7 @@ No account, IP entry or router change is needed. Anyone with the code can try to
 ### Steam with invites or a code
 
 1. Sign in to Steam on each PC and keep the game open. For a private room, select **Host game → Steam → Invite only → Host on Steam**. Guests choose **Join game → Steam invites**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
-2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code in **Join game** or join a listed game in **Join game → Public games**.
+2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code in **Join game** or find a public room in **Lobby browser → Steam**.
 3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch **Wizard Tournament: Arcane Velocity** from its own launcher before accepting an invite.
 
 ### LAN with a direct address
@@ -268,7 +277,7 @@ For computers on the same network, select **Host game → LAN → Host on LAN**.
 
 ### Start a match
 
-The host cycles through ten maps using **Map** in combat modes. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host selects the mode above the roster and uses **Map** to cycle through its arenas. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing mode, map, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
