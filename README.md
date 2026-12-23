@@ -4,6 +4,24 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.29.0 · The Human Element
+
+**Run the launcher on every PC before joining.** This build changes how match reports travel between players.
+
+- **Team Deathmatch** balances the sides at launch. Bots move first. With an odd number of entrants, a reserve bot fills the empty spot for that round. It appears in the match report and leaves the tournament points to the original entrants.
+- **Bots** turn to track you, take time to line up a shot and rotate between three spellbooks per role. Try changing direction as a marksman turns.
+- **Ward** reflects for the first **0.70 seconds**. Watch the gold arc shrink around your crosshair. A flash and sound confirm a return. The full shield lasts 2.25 seconds.
+- **Airborne shots** with Frost Lance, Storm, Laser, Rail Spike and Ricochet get up to 7.5 cm of extra leeway on the first torso hit. Cover still stops them. Headshots need a direct hit.
+- **Race** lets you hold forward and Space from a standing start on a hop section. The first jump waits for the gold bars. Keep holding through the stones, then release for the turn. Bots can misjudge a jump and take a more careful line on the retry.
+
+### Reading a match report
+
+**Damage** shows where wizards lost health. Filter by victim, source and height to check a specific fight. **Rivals** shows who killed whom, how many kills happened within five seconds of spawning and which spell finished the most fights. These views need rounds played on v0.29.0 or later. Older reports still open.
+
+Open **Timings** for a single match to check frame intervals, the last arena load, network round trips and voice recognition. P95 is the time that 95% of samples stayed at or below. The host samples connected guests. A guest sees their own smoothed round trip. Voice timing uses the audio clock from the start of speech to recognition, including the time spent saying the spell.
+
+Players in the match receive hit locations and kill credit. Each PC adds its own timing summary locally. Reports store no voice recordings or transcripts. Long matches can exceed the location log limit. The report marks missing samples and keeps the full totals.
+
 ## v0.28.0 · The Grand Tournament
 
 Run the launcher on every PC before joining. This update changes how players exchange round and race data.
@@ -53,7 +71,7 @@ Run over the glowing seals in any combat arena. An empty site leaves a faint out
 | Pickup | Effect | Returns after |
 | --- | --- | --- |
 | Red flask | Up to 35 HP. Players at full health leave it for someone else. | 20 s |
-| Cyan shield | Ward for 2.25 seconds, with a 0.45-second reflection window. | 27 s |
+| Cyan shield | Ward for 2.25 seconds, with a 0.70-second reflection window. | 27 s |
 | Golden orb | **Overpower** gives +50% damage for offensive spells cast during the next 8 seconds. The first orb appears 14 seconds into play. | 45 s |
 
 Bots can take pickups. Watch for a gold ring around a powered wizard’s staff. Death ends Overpower. Power applies when the spell is cast, so a Fireball keeps the bonus in flight.
@@ -157,7 +175,7 @@ Changing modes recalls the last arena you chose for each one. Match reports and 
 Everyone should run the launcher before joining. All eleven combat arenas support these three modes in **Practice** and **Host game**.
 
 - **Crown of Madness** starts with one wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
-- **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. Put at least one wizard on each side. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
+- **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. The host balances uneven sides automatically at launch. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
 - **Free for all** is the original race to the kill limit. Pick it with zero bots in Practice to explore alone.
 
 **How long can you keep the crown?** It gains velvet and a sapphire after two seconds, wings at four and three orbiting crowns at six. At nine seconds a tiny crowned chicken takes the throne. Each steal restarts the show. The crown is cosmetic and your hitbox stays the same.
@@ -217,7 +235,7 @@ Select **Practice → Free for all → Castle** and set bots to zero for a tour.
 
 ## Turn a spell around
 
-Cast **Ward** just before impact. The gold shield returns direct attacks for the first **0.45 seconds**. The shield then turns turquoise and continues blocking until 2.25 seconds have elapsed. Ward has a 7.5 second cooldown. Use the gold bar under your crosshair to learn the timing.
+Cast **Ward** just before impact. The gold shield returns direct attacks for the first **0.70 seconds**. The shield then turns turquoise and continues blocking until 2.25 seconds have elapsed. Ward has a 7.5 second cooldown. Use the gold arc around your crosshair to learn the timing.
 
 - Ember, Fireball and Volley turn turquoise and fly towards the attacker's position. Watch for Fireball's new turquoise trail starting at the point of reflection. You can dodge a return. A second Ward absorbs it.
 - Frost Lance, Storm's main strike, Siphon, Laser, Rail Spike, Ricochet, Torsion and Big Head send a body shot back. Cover or a third player can intercept it. Gust, Nova, splash damage and secondary Storm arcs are blocked.
@@ -243,7 +261,7 @@ For a playtest, choose **PvP**, **This session** and **Human players**. Cycle th
 
 Reports contain display names, match settings, UTC start time, spellbooks, combat totals, death locations, race incidents and tournament scores. The game shares them with the players in that match. It sends no analytics to a central service. Reports contain no mic audio, transcripts, chat, IP addresses or account IDs. Under **Match history**, **Save locally** defaults to on and keeps the latest 100 results on this PC. Turning it off leaves existing history and other players' settings alone.
 
-**Export rounds CSV** opens a new folder containing six tables covering all wizards in the selected rounds, including bots. The deaths.csv file includes world coordinates, cause, life duration and elapsed match time. Use **Export match CSV** for a single match or **Export all CSV** for the full saved history. Share the folder only with people you trust. History and exports live under `%APPDATA%\Godot\app_userdata\The Wizards of Voice\playtests`. Exports remain until you remove them.
+**Export rounds CSV** opens a new folder containing eight tables covering all wizards in the selected rounds, including bots. The **deaths.csv** file includes world coordinates, cause, life duration, elapsed match time and finisher. **damage.csv** tracks HP lost per hit and **performance.csv** contains the timing summary from this PC. Use **Export match CSV** for a single match or **Export all CSV** for the full saved history. Share the folder only with people you trust. History and exports live under `%APPDATA%\Godot\app_userdata\The Wizards of Voice\playtests`. Exports remain until you remove them.
 
 ## Choose an arena
 
@@ -392,7 +410,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Laser, Laser Beam or Sun Ray | Hit the first wizard instantly for 32 damage. Cooldown of 1.25 seconds |
 | Rail Spike, Rail or Spike | Pierce one wizard to hit a second in line for 55 damage each. Ward, spawn protection and cover stop the spike |
 | Ricochet, Bank Shot or Rebound | Deal 36 damage directly or bounce once off a solid surface. Breakable cover absorbs the shot |
-| Ward, Shield, Guard or Barrier | Reflect for 0.45 seconds and block for 2.25 seconds total |
+| Ward, Shield, Guard or Barrier | Reflect for 0.70 seconds and block for 2.25 seconds total |
 | Blink | Move up to 5.35 metres forward, stopping at walls |
 | Volley | Fire five bolts dealing 15 damage each |
 | Mend | Restore up to 32 health |
