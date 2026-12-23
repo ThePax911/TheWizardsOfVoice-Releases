@@ -4,13 +4,19 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.26.0 · Primordial Magic
+## v0.27.0 · Hidden Incantations
 
 **Run the launcher on every PC before playing together.** Pick **Practice** or **Host game**, choose a combat mode and switch **Primordial** on. Hosts can also toggle it in a waiting lobby. Guests ready up again after any change. The rule starts off. Race stays movement-only.
 
+### Find the six hidden spells
+
+Each combat arena hides one engraved seal. Walk within five metres and face it to reveal the words. Press **Esc** to open your journal. Each missing entry names two arenas where the same words can be found. Look for a dark stone tablet with a glowing pattern and gold trim.
+
+A friend can teach you the words anywhere. Say them in a match with Primordial enabled to cast immediately. Reading an inscription or successfully casting the spell adds it to your journal on this PC. The six secrets share a cooldown with the three starting spells. Your journal stays private. The full CSV playtest export includes the spell names.
+
 ### Speak the incantations
 
-Press **M** to enable local spell recognition. Say both words together. Press **Esc** to see the phrases in game. These Latin-inspired incantations are available to every human player when enabled and share one **24-second cooldown**. They leave your four regular spell slots free. **V** controls open mic chat separately.
+Press **M** to enable local spell recognition. Say both words together. Press **Esc** to review the words you know. These Latin-inspired incantations are available to every human player when enabled and share one **24-second cooldown**. They leave your four regular spell slots free. **V** controls open mic chat separately.
 
 | Say | Effect |
 | --- | --- |
@@ -22,7 +28,7 @@ Walls block all three effects. Ward can absorb the attacks. To try the pronuncia
 
 ### Contest the pickups
 
-Run over the glowing rings in any combat arena. They light up again in the last three seconds before an item returns.
+Run over the glowing seals in any combat arena. An empty site leaves a faint outline. The runes draw themselves back in during the last three seconds before the item returns.
 
 | Pickup | Effect | Returns after |
 | --- | --- | --- |
