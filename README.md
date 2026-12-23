@@ -4,6 +4,20 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.28.0 · The Grand Tournament
+
+Run the launcher on every PC before joining. This update changes how players exchange round and race data.
+
+**Host game → Tournament** queues up to five rounds. Pick the opening mode, map and target in Host game, then add rounds and choose their modes, arenas and targets. Try Castle FFA, Gallows Run and a Crown of Madness final in Gilded Ring. You can try a tournament in Practice with bots, too. **Presets** stores four setups locally, including your playlist, bot count, difficulty, casting rules, friendly fire and respawn delay. Loading a preset leaves lobby visibility and connection type alone.
+
+**Next round** keeps everyone together. The playlist takes the place of map voting for the tournament. Race always disables spells. Teams are balanced when entering a later team round. The first three places earn 3, 2 and 1 points. Equal scores behind the winner share a place. In Team Deathmatch, each winner earns 3 and each opponent earns 1. Total wins break a tie for the crown. Wizards still tied share it. Restarting a tournament or reopening the lobby clears the live scores. Previous standings stay in saved match reports.
+
+**Match report → Honours** shows head hits, longest kill distance from a midair cast, Ward reflections and the most mishaps from falls, race traps or self-kills. **Heatmap** shows where the victims were. Pick a player or filter humans and bots. Use **First 5 seconds** to look for unsafe spawns, or **Falls** to inspect dangerous jumps. The height filter uses the victim’s height at the incident. Hover over a dot for details. To compare several matches, open **Match history → Compare rounds → Heatmap** and pick the arena. The map records the first 384 incidents per match. Older reports have no locations.
+
+**Practice → Race → 0 bots** starts a solo time trial. Finish before the clock expires to record a best time. Choose a ghost in Race setup, in the race lobby or from the pause menu. Race your personal best, the fastest rival, or a specific wizard who completed the same course in a match you shared. Ghosts have no collision. Choose **Off** to hide them.
+
+The host shares completed human race paths and times with everyone in that match. **Match history → Save locally** controls whether this PC saves new reports and best paths. Each course keeps your fastest run and up to eight rivals, grouped by display name.
+
 ## v0.27.1 · Arena selection
 
 In **Host game** and **Practice**, use the mouse wheel or drag the scrollbar to browse the map previews. Click a map to select it. Each game mode remembers its own choice.
@@ -113,7 +127,7 @@ In **Shattered Archive**, look for the floating book above the split reading roo
 - **Blood Cathedral** has stained-glass walls you can shoot through, side galleries and three hanging chandeliers. Shoot one down and get outside the warning circle.
 - **Alchemist’s Foundry** has molten channels, lifts and launch pads. Shoot valves to launch rivals or hit a banded keg for a heavier blast. A wizard who knocks someone into a hazard gets up to four seconds of kill credit.
 
-After a match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race rematches stay on the chosen track.
+After a standalone combat match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race rematches stay on the chosen track.
 
 **Skyfall**, **Soul Reaper** and **Wall Wraith** reward airborne, swinging and wall-running kills. They appear on screen. Record optional local takes in the voice booth. Ember, Volley, Fireball and Meteor use a new pixel-art flame, with turquoise projectiles on Ward returns.
 
@@ -227,9 +241,9 @@ Everyone should update before joining a room. Select **Match report** on the res
 
 For a playtest, choose **PvP**, **This session** and **Human players**. Cycle the player button to focus on a friend. Open casting allows keys and voice. **With bots** covers network games with AI. **Practice** covers local games. Keep the same wizard names between rounds. The game groups identical names together.
 
-Reports contain display names, match settings, UTC start time, spellbooks and combat totals. The game shares them with the players in that match. It sends no analytics to a central service. Reports contain no mic audio, transcripts, chat, IP addresses or account IDs. Under **Match history**, **Save locally** defaults to on and keeps the latest 100 results on this PC. Turning it off leaves existing history and other players' settings alone.
+Reports contain display names, match settings, UTC start time, spellbooks, combat totals, death locations, race incidents and tournament scores. The game shares them with the players in that match. It sends no analytics to a central service. Reports contain no mic audio, transcripts, chat, IP addresses or account IDs. Under **Match history**, **Save locally** defaults to on and keeps the latest 100 results on this PC. Turning it off leaves existing history and other players' settings alone.
 
-**Export rounds CSV** opens a new folder containing five tables covering all wizards in the selected rounds, including bots. Use **Export match CSV** for a single match or **Export all CSV** for the full saved history. Share the folder only with people you trust. History and exports live under `%APPDATA%\Godot\app_userdata\The Wizards of Voice\playtests`. Exports remain until you remove them.
+**Export rounds CSV** opens a new folder containing six tables covering all wizards in the selected rounds, including bots. The deaths.csv file includes world coordinates, cause, life duration and elapsed match time. Use **Export match CSV** for a single match or **Export all CSV** for the full saved history. Share the folder only with people you trust. History and exports live under `%APPDATA%\Godot\app_userdata\The Wizards of Voice\playtests`. Exports remain until you remove them.
 
 ## Choose an arena
 
@@ -321,7 +335,7 @@ For computers on the same network, select **Host game → LAN → Host on LAN**.
 
 ### Start a match
 
-The host selects the mode above the roster and uses **Map** to cycle through its arenas. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing mode, map, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host selects the mode above the roster and uses **Choose map** to browse its arenas. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing mode, map, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
