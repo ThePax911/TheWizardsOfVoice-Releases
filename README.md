@@ -4,7 +4,13 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.27.0 · Hidden Incantations
+## v0.27.1 · Arena selection
+
+In **Host game** and **Practice**, use the mouse wheel or drag the scrollbar to browse the map previews. Click a map to select it. Each game mode remembers its own choice.
+
+Hosts can open **Choose map** in a waiting lobby. Click a new map to switch immediately. The room code, teams and rules stay the same. Guests must ready up again after a change. Press **Esc** or **Cancel** to close the picker without changing anything.
+
+## Hidden Incantations
 
 **Run the launcher on every PC before playing together.** Pick **Practice** or **Host game**, choose a combat mode and switch **Primordial** on. Hosts can also toggle it in a waiting lobby. Guests ready up again after any change. The rule starts off. Race stays movement-only.
 
