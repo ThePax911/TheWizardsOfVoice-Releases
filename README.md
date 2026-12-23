@@ -2,7 +2,7 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
+Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
 ## Breach and Fall
 
@@ -27,11 +27,13 @@ Music by [Clement Panchout](https://www.clementpanchout.com) from the [Free Musi
 
 ## The Wizard's Wardrobe
 
-Pick **Outfit I**, **II** or **III**. Use the arrows to change the wizard, eyes, hat and staff. Try **Randomise** for a surprise or **Reset** to get the selected wizard's original gear and colours back.
+Choose **Outfit I**, **II** or **III**. The Star Elf, Goblin and Raven buttons load complete outfits into the selected slot. Use the face, eyes, hat and staff arrows to mix pieces from any set. Every wizard has the same hitbox, headshot height and first-person view. **Randomise** rolls a new combination. **Reset** restores the selected face’s matching outfit.
 
-Drag your wizard to turn, scroll to zoom, or press **Spin** to rotate automatically. **Face** shows the eyes and hat together. **Staff** shows the staff head on its own. **Full** returns to the complete outfit.
+Drag your wizard to turn, scroll to zoom, or press **Spin** to rotate automatically. **Face** shows the eyes and hat together. **Staff** isolates the whole staff. **Full** returns to the complete outfit.
 
-Choose **Robe**, **Trim**, **Eyes** or **Crystal**, then drag around the wheel. The vertical bar adjusts brightness. You can also click a swatch or enter a six-digit hex colour. Trim colours the metal fittings too.
+Choose **Wizard dyes** for the robe, trim, eyes and jewels. **Staff dyes** lets you colour the shaft, metal, edges, wrap, inlay, crystal and facets separately on all eight staffs, including Orrery, Wyrmjaw and Gatekeeper. **Match outfit** resets all seven staff colours to suit your wizard.
+
+Select a part, then drag around the wheel. The vertical bar adjusts brightness. You can also click a swatch or enter a six-digit hex colour.
 
 **Save & equip** saves all three outfits on this computer and wears the selected one. **Discard** or Escape cancels the edits. Your friends see the equipped outfit. Your own sleeve and staff match it. You can switch spellbooks without changing your saved look.
 
@@ -83,7 +85,7 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 
 ## Choose an arena
 
-Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Multiplayer → Host / Custom game**.
+Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Host game**.
 
 - **Castle** has a library, dungeon, chapel, high bell tower and fifteen Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
@@ -92,11 +94,11 @@ Every arena is a free-for-all. The first wizard to reach the score limit wins. C
 
 ## Set up a custom game
 
-1. Select **Multiplayer → Host / Custom game** and choose an arena.
+1. Select **Host game** and choose an arena.
 2. Pick **0–5 bots**, **1–50 kills to win** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
-3. Choose **Private** to use an Internet room code, a Steam invitation or a direct LAN connection. **Steam friends** limits the room to the host's friends. **Public** lists the room in **Multiplayer → Public games** on Steam.
+3. Keep **Internet code** for direct play with friends, or pick **LAN** on a shared network. **Steam** offers **Invite only**, **Friends** and **Public**. Public games appear under **Join game → Public games**.
 4. Select **Casting** to switch between voice plus keys and **Voice only**. Voice only disables manual spell buttons for every human player. Bots still cast. Each player must enable recognition with **M** or **Enable voice casting**. Open mic chat stays separate.
-5. Choose **Host lobby** or **Host on Steam**. Once guests are ready, select **Start match**.
+5. Choose **Create lobby code**, **Host on LAN** or **Host on Steam**. Once guests are ready, select **Start match**.
 
 ## Practice
 
@@ -146,24 +148,24 @@ Select **Spellbook** on the title screen. Arcanist equips Ember, Frost Lance, Wa
 
 ## Create or join a lobby
 
-Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. For code or LAN play, hosts choose **Multiplayer → Host / Custom game → Private → Host lobby**. Guests choose **Multiplayer → Join lobby**. Two to six wizards can play.
+Everyone should run the launcher before playing. Two to six wizards can play. **Join game** recognises Internet codes, Steam codes and LAN addresses automatically.
 
 ### Internet with a room code
 
-1. The host chooses **Internet** and selects **Copy lobby code**. Share the eight characters privately with friends.
-2. Guests choose **Join lobby → Internet**, paste the code and select **Connect**. Capitalization, the dash and spaces are optional.
+1. The host chooses **Host game → Create lobby code** and selects **Copy lobby code**. Share the eight characters privately with friends.
+2. Guests choose **Join game**, paste the code and select **Join lobby**. Capitalization, the dash and spaces are optional.
 
 No account, IP entry or router change is needed. Anyone with the code can try to join while the lobby is open. It expires when the host leaves. [Atyha](https://godotengine.org/asset-library/asset/5646) uses public signaling services to arrange a direct WebRTC connection. Peers can see each other’s network addresses. Play with trusted friends. If a network blocks direct connections or you want relayed play, use Steam.
 
 ### Steam with invites or a code
 
-1. Sign in to Steam on each PC and keep the game open. For an invite-only game, host a **Private** room and select **Steam**. Guests choose **Multiplayer → Join lobby → Steam**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
-2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Connect** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code on the Steam join screen or join a listed game in **Multiplayer → Public games**.
+1. Sign in to Steam on each PC and keep the game open. For a private room, select **Host game → Steam → Invite only → Host on Steam**. Guests choose **Join game → Steam invites**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
+2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code in **Join game** or join a listed game in **Join game → Public games**.
 3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch The Wizards of Voice from its own launcher before accepting an invite.
 
 ### LAN with a direct address
 
-For computers on the same network, select **LAN**. The host uses **Copy address**. If several addresses are shown, choose the one on the same network with **Next address**. Guests paste it and select **Connect**. LAN uses UDP 28777.
+For computers on the same network, select **Host game → LAN → Host on LAN**. The host uses **Copy address**. If several addresses are shown, choose the one on the same network with **Next address**. Guests paste it into **Join game** and select **Join lobby**. LAN uses UDP 28777.
 
 ### Start a match
 
