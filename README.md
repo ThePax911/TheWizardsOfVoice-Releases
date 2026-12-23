@@ -4,6 +4,21 @@
 
 Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. **Customise your wizard** sets your four spells and avatar.
 
+## Review a match
+
+Everyone should update before joining a room. Select **Match report** on the results screen, or **Match history → Compare rounds** from the main menu. The host sends a single report to everyone still connected when a wizard reaches the goal. Leaving early or reopening an unfinished round discards that round.
+
+- **Wizards** shows kills, deaths, best streak, damage dealt and taken, healing, blocks and damage per minute. Respawn time counts. Disconnected time does not.
+- **Spells** counts casts that actually fired. A Volley counts once even if five bolts hit. Hit rate measures casts that took health from at least one rival. Damage counts actual HP lost. Heads counts individual head hits. Ward shows damage blocked outside spawn protection, capped at current HP on each hit.
+- **Tactics** compares attacks by movement at cast time and by input. Spoken counts accepted casts only. A pair means two different spells damaged the same opponent within three seconds, in the same lives. Finish shows how often the second spell killed. Range uses the caster's starting position and the victim's position at impact.
+- **Spellbooks** groups the same four spells in any order. Each wizard who used a book contributes one entry per round. Swapping books and casting during practice excludes that entry from this tab.
+
+For a playtest, choose **PvP**, **This session** and **Human players**. Cycle the player button to focus on a friend. Open casting allows keys and voice. **With bots** covers network games with AI. **Practice** covers local games. Keep the same wizard names between rounds. The game groups identical names together.
+
+Reports contain display names, match settings, UTC start time, spellbooks and combat totals. The game shares them with the players in that match. It sends no analytics to a central service. Reports contain no mic audio, transcripts, chat, IP addresses or account IDs. Under **Match history**, **Save locally** defaults to on and keeps the latest 100 results on this PC. Turning it off leaves existing history and other players' settings alone.
+
+**Export rounds CSV** opens a new folder containing five tables covering all wizards in the selected rounds, including bots. Use **Export match CSV** for a single match or **Export all CSV** for the full saved history. Share the folder only with people you trust. History and exports live under `%APPDATA%\Godot\app_userdata\The Wizards of Voice\playtests`. Exports remain until you remove them.
+
 ## Choose an arena
 
 Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Multiplayer → Host / Custom game**.
