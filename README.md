@@ -4,6 +4,16 @@
 
 Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## Sound of War
+
+The music builds as spells fly and rivals close in. It stays intense at match point and dips for nearby voices and the herald. Listen for the change between the Castle vaults and its courtyards. Walls muffle distant action, while voice chat stays clear.
+
+Open **Options** to adjust **Music** and **Ambience & echo** separately. The master slider still controls everything.
+
+Fireball and Meteor leave raised crater rims on solid floors. Try banking Ricochet off a wall to see both impact points. Marks cool and persist until the round resets or newer hits replace them. The broken stone will not interrupt a wall run or a jump. Bridges and gates can still break.
+
+Music by [Clement Panchout](https://www.clementpanchout.com) from the [Free Music Pack](https://clement-panchout.itch.io/yet-another-free-music-pack) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tracks have been converted, mixed and looped for the game.
+
 ## The Wizard's Wardrobe
 
 Pick **Outfit I**, **II** or **III**. Use the arrows to change the wizard, eyes, hat and staff. Try **Randomise** for a surprise or **Reset** to get the selected wizard's original gear and colours back.
@@ -95,7 +105,9 @@ Aim for the head with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Embe
 
 Everyone hears **First Offering** for the first elimination, unless a headshot takes priority. Chain eliminations within 5.5 seconds of the previous kill without dying. The herald calls **Double Banishment**, **Triple Banishment**, **Arcane Massacre** and **Archmage** for two through five kills. One blast can earn several kills. Only its highest award plays.
 
-Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. The herald now speaks in a deeper register. Each PC generates the lines locally with an installed Windows speech voice, so voices can vary. The callouts still appear on screen if no voice is available.
+Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. From the main menu choose **Options → Record herald**. Pick a line and click **Record** to open your microphone for up to four seconds. Click **Stop**, **Listen** and **Save take**. Leaving discards an unsaved take. Recordings stay on this computer and are never sent to the lobby.
+
+To import recorded lines, put short PCM WAV files in `%APPDATA%\Godot\app_userdata\The Wizards of Voice\herald` and reopen Record herald. Use `crown-splitter.wav`, `first-offering.wav`, `double-banishment.wav`, `triple-banishment.wav`, `arcane-massacre.wav` and `archmage.wav`. Each file should be 0.15 to 6 seconds long and no more than 4 MiB. Move a file out of this folder and reopen Record herald to restore the default. Missing lines use the installed Windows speech voice if available. Captions work without a voice.
 
 ## Break cover and throw rivals
 
