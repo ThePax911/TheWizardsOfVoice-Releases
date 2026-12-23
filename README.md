@@ -4,6 +4,17 @@
 
 Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## Breach and Fall
+
+Look for **gold diamonds** on the two side posts of a wall or on a banded stone column.
+
+- Try **Practice → Ember Keep** with **Rail Spike** and **Fireball**. Shoot a marked wall at eye level with Rail Spike to open a firing slit. Fire a Fireball low into the stones below it and run through the gap. Aiming low with Fireball alone can also open a passage.
+- In The Ossuary, target the four angled walls. In Starwell look under the obelisks. Try the angel pedestals in Sunforge and the vaults beneath the Castle chapel. The outer boundary and load-bearing frames stay intact.
+- Two direct Fireballs can bring down a marked column. When it splits and the orange ring appears, you have **1.05 seconds** to get outside the ring or cast **Ward**. The shockwave knocks nearby wizards away without taking health. A solid wall can shield you.
+- Breaches stay open for everyone, including players who reconnect. Bots can use the shortcuts. A rematch rebuilds the arena.
+
+**Muscle Man** is the guest voice of the arena herald. Use **Options → Test herald** to cycle through his six callouts. Your own saved recordings still take priority.
+
 ## Sound of War
 
 The music builds as spells fly and rivals close in. It stays intense at match point and dips for nearby voices and the herald. Listen for the change between the Castle vaults and its courtyards. Walls muffle distant action, while voice chat stays clear.
@@ -107,7 +118,7 @@ Everyone hears **First Offering** for the first elimination, unless a headshot t
 
 Under **Options**, use **Test herald** to cycle through the lines or lower **Arena herald** to zero. From the main menu choose **Options → Record herald**. Pick a line and click **Record** to open your microphone for up to four seconds. Click **Stop**, **Listen** and **Save take**. Leaving discards an unsaved take. Recordings stay on this computer and are never sent to the lobby.
 
-To import recorded lines, put short PCM WAV files in `%APPDATA%\Godot\app_userdata\The Wizards of Voice\herald` and reopen Record herald. Use `crown-splitter.wav`, `first-offering.wav`, `double-banishment.wav`, `triple-banishment.wav`, `arcane-massacre.wav` and `archmage.wav`. Each file should be 0.15 to 6 seconds long and no more than 4 MiB. Move a file out of this folder and reopen Record herald to restore the default. Missing lines use the installed Windows speech voice if available. Captions work without a voice.
+To import recorded lines, put short PCM WAV files in `%APPDATA%\Godot\app_userdata\The Wizards of Voice\herald` and reopen Record herald. Use `crown-splitter.wav`, `first-offering.wav`, `double-banishment.wav`, `triple-banishment.wav`, `arcane-massacre.wav` and `archmage.wav`. Each file should be 0.15 to 6 seconds long and no more than 4 MiB. Move a file out of this folder and reopen Record herald to restore the default. Any line without a personal recording uses the original Muscle Man take. Captions still work with the herald muted.
 
 ## Break cover and throw rivals
 
