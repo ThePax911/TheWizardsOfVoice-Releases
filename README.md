@@ -13,7 +13,7 @@ Look for **gold diamonds** on the two side posts of a wall or on a banded stone 
 - Two direct Fireballs can bring down a marked column. When it splits and the orange ring appears, you have **1.05 seconds** to get outside the ring or cast **Ward**. The shockwave knocks nearby wizards away without taking health. A solid wall can shield you.
 - Breaches stay open for everyone, including players who reconnect. Bots can use the shortcuts. A rematch rebuilds the arena.
 
-**Muscle Man** is the guest voice of the arena herald. Use **Options → Test herald** to cycle through his six callouts. Your own saved recordings still take priority.
+**Muscle Man** is the guest voice of the arena herald. His six lines have a deeper pitch and stereo hall reverb. The music returns under the echo. Use **Options → Test herald** to cycle through his six callouts. Your own saved recordings still take priority.
 
 ## Sound of War
 
