@@ -2,11 +2,11 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Choose a wizard, equip four spells and select a map below the wizard on the title screen. Play solo or host a lobby for up to six people.
+Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. **Customise your wizard** sets your four spells and avatar.
 
 ## Choose an arena
 
-Every arena is a free-for-all. The first wizard to reach the score limit wins. Quick practice goes to five eliminations. Choose **Custom game** to set your own rules.
+Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Multiplayer → Host / Custom game**.
 
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
@@ -14,17 +14,21 @@ Every arena is a free-for-all. The first wizard to reach the score limit wins. Q
 
 ## Set up a custom game
 
-1. Choose **Custom game** on the title screen and select an arena.
-2. Use the sliders or the − and + buttons to pick **0–5 bots**, **1–50 kills to win** and a **1–8 second respawn delay**.
-3. Choose **Play solo** to start immediately or **Host lobby** to invite friends over Internet, Steam or LAN. A rematch keeps the rules and resets scores.
+1. Select **Multiplayer → Host / Custom game** and choose an arena.
+2. Pick **0–5 bots**, **1–50 kills to win** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
+3. Choose **Private** to use an Internet room code, a Steam invitation or a direct LAN connection. **Steam friends** limits the room to the host's friends. **Public** lists the room in **Multiplayer → Public games** on Steam.
+4. Select **Casting** to switch between voice plus keys and **Voice only**. Voice only disables manual spell buttons for every human player. Bots still cast. Each player must enable recognition with **M** or **Enable voice casting**. Open mic chat stays separate.
+5. Choose **Host lobby** or **Host on Steam**. Once guests are ready, select **Start match**.
 
-For a quick warm-up, set **Solo bots** on the title screen and select **Practice**. Choose zero to practise movement alone. In a lobby, the host can **Add bot** or **Remove bot** before starting. Each bot takes one of six seats. A friend who joins a full lobby replaces a bot. Only human guests need to ready up.
+## Practice
+
+Choose **Practice** and select zero bots for a quiet arena or up to five opponents. Use **Edit wizard** to pick a spellbook and avatar. During play, press **Escape**, choose **Swap 1–4**, select a spell and resume. Your loadout and voice commands update without restarting. Swapping during a round is limited to practice.
 
 ## Movement
 
 - **Bunny hop.** Hold a movement key and Space to keep jumping. Carry your speed into the next landing, then steer in the air. The meter above your health shows your speed and hop chain.
 - **Wall run.** Run nearly parallel to a long wall and hold Space as you come alongside it. Follow the glowing markings in the new arenas. Release Space during the run to kick away and gain height. Touch down before the next wall run.
-- **Jump pads.** Run onto a mint-green circle. Follow the arrows or steer in the air. You can cast during the launch.
+- **Jump pads.** Run onto a mint-green circle. Hold Space and a movement key through launch and landing to carry your hop chain onto the upper deck. You can cast during the launch.
 - **Frost Lance** stops wall runs. **Testicular Torsion** roots the target. Knockback interrupts a run. Turn off **Shake** in Options to disable the camera lean.
 
 ## Arena herald
@@ -57,24 +61,24 @@ Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
 ## Choose a wizard
 
-Select **Class** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. In **Custom**, press the arrow beside a slot to choose from 18 spells. Picking an equipped spell swaps the slots. Choose an outfit and press **Equip spellbook**. Your choices are saved on this computer.
+Select **Customise your wizard** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. Press the arrow beside any slot to choose from 18 spells. Picking an equipped spell swaps the slots. Use **Avatar** to cycle the three looks independently of your spells, then press **Equip wizard**. Your choices are saved on this computer.
 
 ## Create or join a lobby
 
-Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. Hosts can also reach the connection choices from **Custom game → Host lobby**. Two to six wizards can play.
+Update everyone’s game from the launcher, choose your spellbooks, then pick the same connection type. For code or LAN play, hosts choose **Multiplayer → Host / Custom game → Private → Host lobby**. Guests choose **Multiplayer → Join lobby**. Two to six wizards can play.
 
 ### Internet with a room code
 
-1. The host chooses **Create lobby → Internet** and selects **Copy lobby code**. Share the eight characters privately with friends.
+1. The host chooses **Internet** and selects **Copy lobby code**. Share the eight characters privately with friends.
 2. Guests choose **Join lobby → Internet**, paste the code and select **Connect**. Capitalization, the dash and spaces are optional.
 
 No account, IP entry or router change is needed. Anyone with the code can try to join while the lobby is open. It expires when the host leaves. [Atyha](https://godotengine.org/asset-library/asset/5646) uses public signaling services to arrange a direct WebRTC connection. Peers can see each other’s network addresses. Play with trusted friends. If a network blocks direct connections or you want relayed play, use Steam.
 
 ### Steam with invites or a code
 
-1. Sign in to Steam on each PC and keep the game open. Select **Create lobby → Steam** on the host and **Join lobby → Steam** on guests. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
-2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Connect** in the game. If the invitation does not arrive, use **Copy code** and paste the full **S-** code on the Steam join screen.
-3. Keep Steam running. This friends-only test uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch The Wizards of Voice from its own launcher before accepting an invite.
+1. Sign in to Steam on each PC and keep the game open. For an invite-only game, host a **Private** room and select **Steam**. Guests choose **Multiplayer → Join lobby → Steam**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
+2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Connect** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code on the Steam join screen or join a listed game in **Multiplayer → Public games**.
+3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch The Wizards of Voice from its own launcher before accepting an invite.
 
 ### LAN with a direct address
 
@@ -109,7 +113,7 @@ Gold hit marks show damage dealt. A heavy hit makes the target flinch and adds a
 
 ## Options
 
-Open **Options** on the title screen, in the lobby or from the Escape menu. Adjust master volume, footstep volume, field of view and mouse sensitivity. Switch fullscreen, VSync, low flash and camera shake here. Voice timing and chat controls are in **Voice & proximity chat**. The game saves your preferences locally and starts each session with the microphone off.
+Open **Options** on the title screen, in the lobby or from the Escape menu. Adjust master volume, footstep volume, field of view and mouse sensitivity. Switch fullscreen, VSync, low flash and camera shake here. **Gore** starts on. Switch it off to replace blood and scattered body parts with a gold burst on your PC. Voice timing and chat controls are in **Voice & proximity chat**. The game saves your preferences locally and starts each session with the microphone off.
 
 ## Controls
 
@@ -120,7 +124,7 @@ Open **Options** on the title screen, in the lobby or from the Escape menu. Adju
 | Kick off a wall | Release Space during a wall run |
 | Walk more quietly | Hold Shift while moving |
 | Aim | Mouse |
-| Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 |
+| Cast slots 1–4 | Left click, right click, Q, E or number keys 1–4 unless Voice only is selected |
 | Toggle local spell recognition | M or Enable voice casting |
 | Toggle multiplayer open mic | V or Voice & proximity chat |
 | Show scores | Hold Tab |
