@@ -4,9 +4,33 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.20.0 · Blood and Ashes
+
+**Everyone should start the launcher before joining.** This update includes Arcane Chaos and changes how matches synchronise. Choose **Practice** or **Host game** and select a mode across the top. The AI button changes difficulty.
+
+**Race** is movement only. Try three Apprentice bots first. Run the outer track of Shattered Archive and cross the eight gold hoops in order. Hold Space to chain jumps, kick off walls or use **F** to launch from a turquoise ring. A fall sends you to your last gate. Every heat starts with a three-second countdown. When everyone except one racer finishes, the last racer drops out. At 42 seconds, the fewest completed gates loses, with distance to the next gate breaking ties. Keep winning heats until only one racer remains.
+
+**Last Standing** gives you one life per round. Stay inside the red ring as it closes. The last survivor wins a round. At 65 seconds, remaining health decides the round, with distance to the centre breaking ties. Set a target of one to five rounds. In both elimination modes, click while spectating to follow another survivor.
+
+**Roulette** starts everyone with the same four spells. Each kill swaps one slot. Your last point must come from Big Head or Testicular Torsion. Watch the new slot on the HUD. The finishing spells recharge in 1.25 seconds at match point.
+
+**Domination** awards a point for every second you control the gold circle alone. A rival in the circle stops the clock. Follow the marker to a new location every 22 seconds. On Castle, fight through the library, chapel, dungeon and bell tower.
+
+### Three new arenas
+
+- **Shattered Archive** has moving platforms, four breakable bridges and a permanent outside route. Swing across the void or take the long way around.
+- **Blood Cathedral** has stained-glass walls you can shoot through, side galleries and three hanging chandeliers. Shoot one down and get outside the warning circle.
+- **Alchemist’s Foundry** has molten channels, lifts and launch pads. Shoot valves to launch rivals or hit a banded keg for a heavier blast. A wizard who knocks someone into a hazard gets up to four seconds of kill credit.
+
+After a match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race always uses the Archive circuit.
+
+**Skyfall**, **Soul Reaper** and **Wall Wraith** reward airborne, swinging and wall-running kills. They appear on screen. Record optional local takes in the voice booth. Ember, Volley, Fireball and Meteor use a new pixel-art flame, with turquoise projectiles on Ward returns.
+
+New modes include an objective score in match reports and players.csv. It counts Roulette points, control seconds, the heat you reached in Race, or round wins. The last racer standing ranks above everyone eliminated in the final heat.
+
 ## v0.18.0 · Gilded Ring and Twin Keeps
 
-Try **Practice → Crown of Madness → Gilded Ring** with **three Apprentice bots** and a **45-second target**. You start with the crown on Apprentice in Practice, including rematches. When someone steals it, follow the gold marker and watch their health. Cut across the centre to intercept them on the outer track.
+Try **Practice → Crown → Gilded Ring** with **three Apprentice bots** and a **45-second target**. You start with the crown on Apprentice in Practice, including rematches. When someone steals it, follow the gold marker and watch their health. Cut across the centre to intercept them on the outer track.
 
 Click the **AI** button beside Bots in Practice or Host game to cycle through four difficulties. Hosts can also change it beside the lobby roster. The setting applies to all bots. It changes aim, reactions, movement and casting frequency. Every wizard keeps the same health, hitbox and spell damage.
 
@@ -25,7 +49,7 @@ Changing modes recalls the last arena you chose for each one. Match reports and 
 
 ## Crown of Madness and Team Deathmatch
 
-Everyone should run the launcher before joining. All seven arenas support three modes in **Practice** and **Host game**.
+Everyone should run the launcher before joining. All ten arenas support these three modes in **Practice** and **Host game**.
 
 - **Crown of Madness** starts with one wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
 - **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. Put at least one wizard on each side. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
@@ -35,7 +59,7 @@ Everyone should run the launcher before joining. All seven arenas support three 
 
 Each bot has a different spellbook. Aster pushes close with Fireball and Nova, Briar drains and heals, Cirrus watches long sightlines with Rail Spike, Dusk rushes in with Haste and Gust, and Echo calls down Meteor. Bots assigned to the chase pursue the wearer. A crowned bot tries to keep its distance.
 
-**Match history → Compare rounds → All modes** cycles through FFA, Crown and Teams. Crown reports show total seconds and longest reign. Team victories count for every teammate. Older rounds still appear under FFA.
+**Match history → Compare rounds → All modes** cycles through all seven modes. Crown reports show total seconds and longest reign. Team victories count for every teammate. Older rounds still appear under FFA.
 
 ## Breach and Fall
 
@@ -204,7 +228,7 @@ For computers on the same network, select **Host game → LAN → Host on LAN**.
 
 ### Start a match
 
-The host cycles through all seven maps using **Map**. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through ten maps using **Map** in combat modes. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
@@ -279,4 +303,4 @@ Listener.exe uses the local Windows desktop English speech recognizer and defaul
 
 ## Credits
 
-The game features sounds by [TomMusic](https://tommusic.itch.io/free-fantasy-200-sfx-pack) and effects adapted from [gennai's Godot 4 Free VFX](https://github.com/kai777123/godot-4-free-vfx), the [Godot VFX Library](https://github.com/iHoshiii/Godot-VFX) and [GonchoMaster's Frozen shader](https://godotshaders.com/shader/hyper-status-frozen-ice-crust-that-creeps-up-any-mesh/). See Engine notices.txt for licenses.
+The game features sounds by [TomMusic](https://tommusic.itch.io/free-fantasy-200-sfx-pack) and effects adapted from [gennai's Godot 4 Free VFX](https://github.com/kai777123/godot-4-free-vfx), the [Godot VFX Library](https://github.com/iHoshiii/Godot-VFX) [binbun’s 3D Pixelart Projectile](https://godotshaders.com/shader/3d-pixelart-projectile/) and [GonchoMaster's Frozen shader](https://godotshaders.com/shader/hyper-status-frozen-ice-crust-that-creeps-up-any-mesh/). See Engine notices.txt for licenses.
