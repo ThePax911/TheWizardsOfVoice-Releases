@@ -4,6 +4,38 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.26.0 · Primordial Magic
+
+**Run the launcher on every PC before playing together.** Pick **Practice** or **Host game**, choose a combat mode and switch **Primordial** on. Hosts can also toggle it in a waiting lobby. Guests ready up again after any change. The rule starts off. Race stays movement-only.
+
+### Speak the incantations
+
+Press **M** to enable local spell recognition. Say both words together. Press **Esc** to see the phrases in game. These Latin-inspired incantations are available to every human player when enabled and share one **24-second cooldown**. They leave your four regular spell slots free. **V** controls open mic chat separately.
+
+| Say | Effect |
+| --- | --- |
+| **Ignis Corona** | A fiery ring deals 46 damage and throws enemies back within 6 metres. |
+| **Glacia Vento** | Aim a cone of frost up to 11 metres ahead for 32 damage and a slow. |
+| **Vita Lux** | Restore up to 36 HP to yourself and teammates within 7 metres. Removes frost and roots, and grants 2.5 seconds of Haste. |
+
+Walls block all three effects. Ward can absorb the attacks. To try the pronunciation, say the words in a waiting lobby with casting enabled. The game shows what it heard without spending your cooldown.
+
+### Contest the pickups
+
+Run over the glowing rings in any combat arena. They light up again in the last three seconds before an item returns.
+
+| Pickup | Effect | Returns after |
+| --- | --- | --- |
+| Red flask | Up to 35 HP. Players at full health leave it for someone else. | 20 s |
+| Cyan shield | Ward for 2.25 seconds, with a 0.45-second reflection window. | 27 s |
+| Golden orb | **Overpower** gives +50% damage for offensive spells cast during the next 8 seconds. The first orb appears 14 seconds into play. | 45 s |
+
+Bots can take pickups. Watch for a gold ring around a powered wizard’s staff. Death ends Overpower. Power applies when the spell is cast, so a Fireball keeps the bonus in flight.
+
+### Bot movement
+
+Racers now line up with slopes before jumping, brake into corners and use different lines through the gates. Watch the finishers turn back towards the field. In combat, bots check the landing and the space beyond it before chaining jumps. They also counter-steer near the Archive chasm and Foundry lava.
+
 ## v0.25.0 · Open Lobbies
 
 Run the launcher on every PC before you play together. The new lobby rules require the same version.
