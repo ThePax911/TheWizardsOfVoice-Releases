@@ -4,17 +4,36 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.17.0 · Crown of Madness
+## v0.18.0 · Gilded Ring and Twin Keeps
 
-Everyone should run the launcher before joining. All five arenas support three modes in **Practice** and **Host game**.
+Try **Practice → Crown of Madness → Gilded Ring** with **three Apprentice bots** and a **45-second target**. You start with the crown on Apprentice in Practice, including rematches. When someone steals it, follow the gold marker and watch their health. Cut across the centre to intercept them on the outer track.
 
-- **Crown of Madness** starts with one random wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
+Click the **AI** button beside Bots in Practice or Host game to cycle through four difficulties. Hosts can also change it beside the lobby roster. The setting applies to all bots. It changes aim, reactions, movement and casting frequency. Every wizard keeps the same health, hitbox and spell damage.
+
+| Bot difficulty | Maximum bots hunting the wearer | What to expect |
+|---|---|---|
+| Apprentice | 1 | Slower reactions, wider misses and less dodging |
+| Adept | 2 | Faster casting and some projectile leading |
+| Expert | 3 | More evasive movement and deliberate headshots |
+| Archmage | 5 | Full pursuit, tight aim and the fastest reactions |
+
+Other bots fight each other or nearby rivals. Stray spells and explosions can still hit the wearer. Human opponents can always join the chase. Multiplayer uses a random starting wearer at every difficulty.
+
+**Team Deathmatch** opens on **Twin Keeps**. Each side spawns at its own stronghold. Follow the arrows to the flanks, take a ramp or jump pad up to the walkways and shoot out the central bridge to divide the upper route. The ground crossing stays open.
+
+Changing modes recalls the last arena you chose for each one. Match reports and CSV exports include bot difficulty for new matches with bots.
+
+## Crown of Madness and Team Deathmatch
+
+Everyone should run the launcher before joining. All seven arenas support three modes in **Practice** and **Host game**.
+
+- **Crown of Madness** starts with one wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
 - **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. Put at least one wizard on each side. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
 - **Free for all** is the original race to the kill limit. Pick it with zero bots in Practice to explore alone.
 
 **How long can you keep the crown?** It gains velvet and a sapphire after two seconds, wings at four and three orbiting crowns at six. At nine seconds a tiny crowned chicken takes the throne. Each steal restarts the show. The crown is cosmetic and your hitbox stays the same.
 
-Try **Practice → Crown of Madness → Castle** with five bots. Aster pushes close with Fireball and Nova, Briar drains and heals, Cirrus watches long sightlines with Rail Spike, Dusk rushes in with Haste and Gust, and Echo calls down Meteor. They chase the wearer and try to keep their distance when crowned.
+Each bot has a different spellbook. Aster pushes close with Fireball and Nova, Briar drains and heals, Cirrus watches long sightlines with Rail Spike, Dusk rushes in with Haste and Gust, and Echo calls down Meteor. Bots assigned to the chase pursue the wearer. A crowned bot tries to keep its distance.
 
 **Match history → Compare rounds → All modes** cycles through FFA, Crown and Teams. Crown reports show total seconds and longest reign. Team victories count for every teammate. Older rounds still appear under FFA.
 
@@ -101,6 +120,8 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 
 Choose your arena and mode in **Practice** or **Host game**.
 
+- **Gilded Ring** has six entrances to the centre, three Soul Chain rings, breakable walls and a clear outer circuit.
+- **Twin Keeps** has mirrored team bases, four Soul Chain rings, four jump pads, two raised flanks and a collapsible crossing.
 - **Castle** has a library, dungeon, chapel, high bell tower and fifteen Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
@@ -183,7 +204,7 @@ For computers on the same network, select **Host game → LAN → Host on LAN**.
 
 ### Start a match
 
-The host cycles through all five maps using **Map**. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all seven maps using **Map**. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots, difficulty or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
