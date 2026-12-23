@@ -4,6 +4,16 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.23.0 · The Thinking Mage
+
+Try **Practice → Domination → Shattered Archive** with five Expert bots. Press **F7** to see each bot’s goal and the first two steps it plans to take. Press it again to hide the panel. This view is available only in solo combat practice.
+
+- **Duels** · Watch for a wounded wizard slipping behind cover to cast Mend. A bot with the right spells can shield itself first or steal health with Siphon. Experienced opponents can time Ward against incoming projectiles.
+- **Objectives** · Bots spread out on the capture point, try to knock rivals out of it and turn towards the next one when it moves. In Teams they can prioritise threats near wounded allies. Crown wearers try to make space.
+- **Survival and Roulette** · Bots dodge marked Meteors, head for safety as the ring closes and save Big Head or Torsion for the winning blow in Roulette.
+
+The host runs the new AI. Launch the updated game before hosting. Spell damage, cooldowns and bot difficulty settings still work as before. Race keeps its dedicated steering.
+
 ## v0.22.0 · Stormglass
 
 **Run the launcher before joining your friends.** In **Practice → Teams**, pick **Stormglass** with five bots to try a 3v3. You can also select **Teams** when hosting.
