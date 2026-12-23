@@ -4,6 +4,21 @@
 
 Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. **Customise your wizard** sets your four spells and avatar.
 
+## Turn a spell around
+
+Cast **Ward** just before impact. The gold shield returns direct attacks for the first **0.45 seconds**. The shield then turns turquoise and continues blocking until 2.25 seconds have elapsed. Ward has a 7.5 second cooldown. Use the gold bar under your crosshair to learn the timing.
+
+- Ember, Fireball and Volley turn turquoise and fly towards the attacker's position. You can dodge a return. A second Ward absorbs it.
+- Frost Lance, Storm's main strike, Siphon, Laser, Rail Spike, Ricochet, Torsion and Big Head send a body shot back. Cover or a third player can intercept it. Gust, Nova, splash damage and secondary Storm arcs are blocked.
+- **Meteor** can be stolen at impact. The nearest wizard in the blast with a fresh Ward cancels the blast and marks the original caster's position. The new strike gives another 0.9 seconds to escape.
+- The defender earns any damage and kills from the return. Check Ward in the Spells tab for those totals.
+
+During respawn, **Last hits** shows the last three contacts of that life. Read from top to bottom. The last row is lethal. HEAD means a headshot, RETURN means a reflected spell, BLOCK means a shield stopped the hit and PARRY means you sent it back. Consecutive pellets from the same Volley share a row. The final victim also gets a recap beside the scoreboard.
+
+## Break a crossing
+
+Look for the gold diamonds on Starwell's four bridges and Sunforge's two central spans. Hit one twice with Fireball or land a Meteor squarely on it. Orange cracks and a sharp sound give you **0.85 seconds** to escape. Jump for the edge or drop to the court below. Falling through costs no health. Ramps and pad landings stay intact. Sunforge's four wooden gates marked with a gold X break with one direct Fireball, opening routes underneath the balconies. The arena resets on rematch.
+
 ## Review a match
 
 Everyone should update before joining a room. Select **Match report** on the results screen, or **Match history → Compare rounds** from the main menu. The host sends a single report to everyone still connected when a wizard reaches the goal. Leaving early or reopening an unfinished round discards that round.
@@ -157,7 +172,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Laser, Laser Beam or Sun Ray | Hit the first wizard instantly for 32 damage. Cooldown of 1.25 seconds |
 | Rail Spike, Rail or Spike | Pierce one wizard to hit a second in line for 55 damage each. Ward, spawn protection and cover stop the spike |
 | Ricochet, Bank Shot or Rebound | Deal 36 damage directly or bounce once off a solid surface. Breakable cover absorbs the shot |
-| Ward, Shield, Guard or Barrier | Block all damage for 2.25 seconds |
+| Ward, Shield, Guard or Barrier | Reflect for 0.45 seconds and block for 2.25 seconds total |
 | Blink | Move up to 5.35 metres forward, stopping at walls |
 | Volley | Fire five bolts dealing 15 damage each |
 | Mend | Restore up to 32 health |
