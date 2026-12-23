@@ -1,8 +1,17 @@
-# The Wizards of Voice
+# Wizard Tournament: Arcane Velocity
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
+
+## v0.24.0 · Arcane Velocity
+
+**Everyone should run the launcher before playing together.** The Wizards of Voice is now **Wizard Tournament: Arcane Velocity**. Existing launchers still update the game. Download the current launcher above if you want the new title on the launcher itself. The game keeps the original install filenames and save folder so your wizard, settings, recorded lines and match history stay with you.
+
+- **Crown · Gilded Ring** has grown from 34 to 45 metres across the flats. Take one of six green pads to the high gallery, use the parapets for cover or cut through the middle to intercept the wearer.
+- **Last Standing · Ashen Dial** gives each wizard a sheltered start with two ways out. The starts rotate every round. Look for the giant hourglass over the final safe ground.
+- **Race · Gallows Run and Cinder Crucible** have 37 new landing stones across 12 stretches. Run up to the twin gold bars, hold Space and move towards the next arrow. Release Space as you reach the exit to regain grip for the turn. Turquoise diamonds mark hop sections on the map.
+- **Air control** gives you a little more sideways steering during ordinary jumps. The speed limit and jump height stay the same.
 
 ## v0.23.0 · The Thinking Mage
 
@@ -251,7 +260,7 @@ No account, IP entry or router change is needed. Anyone with the code can try to
 
 1. Sign in to Steam on each PC and keep the game open. For a private room, select **Host game → Steam → Invite only → Host on Steam**. Guests choose **Join game → Steam invites**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
 2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code in **Join game** or join a listed game in **Join game → Public games**.
-3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch The Wizards of Voice from its own launcher before accepting an invite.
+3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch **Wizard Tournament: Arcane Velocity** from its own launcher before accepting an invite.
 
 ### LAN with a direct address
 
