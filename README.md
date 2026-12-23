@@ -4,18 +4,27 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.21.0 · The Gauntlets
+## v0.22.0 · Stormglass
+
+**Run the launcher before joining your friends.** In **Practice → Teams**, pick **Stormglass** with five bots to try a 3v3. You can also select **Teams** when hosting.
+
+- **Stormglass** puts two opposing sanctums around a magical orrery. Take the ramps from the centre, spring up from a side hall, or break the glass and push under the raised circuit. Each bridge can fall independently.
+- **Twin Keeps** has two covered side passages. Look for the coloured arches outside each base. Blast a gate to cut back into the centre. Team bots split between the middle, side routes and upper positions.
+- **Shattered Archive** now rises three storeys. The Scriptorium is 11 m above the reading room. Take a side ramp or chain two pad launches to reach it. Domination moves between all three floors.
+- **Race** adds bends and a longer side route past each spike trap. The live map shows your position in turquoise, rivals in white, hazards in red and your next gate in gold. Bots take different lines, look ahead into corners and time their approaches to blades and spikes.
+
+### Race courses
 
 **Everyone should start the launcher before joining.** Open **Practice → Race** or **Host game → Race** to choose a course. Hosts can also switch tracks in the lobby. Try three Apprentice bots first.
 
-- **Gallows Run** takes you over moonlit towers, narrow beams and broken causeways. Follow 16 gates over roughly 494 m. The limit is 110 seconds per heat.
-- **Cinder Crucible** climbs above molten rock through 18 gates over roughly 626 m. You have 135 seconds per heat.
+- **Gallows Run** takes you over moonlit towers, narrow beams and broken causeways. Follow 16 gates over roughly 497 m. The limit is 110 seconds per heat.
+- **Cinder Crucible** climbs above molten rock through 18 gates over roughly 629 m. You have 135 seconds per heat.
 
 Race is movement only. Cross the gold hoops in order. Floor arrows show the exit and red marks on the map indicate hazards. Jump the striped gaps and spike plates, and wait for a blade to swing clear or dodge to the opposite edge. Hold **Space** to chain jumps or run on a wall. Hold **F** at a turquoise ring to swing. A fall or trap sends you back to your last gate.
 
 Each heat starts with a three-second countdown. When everyone except one racer qualifies, the last racer drops out. At the time limit, the racer with the fewest completed gates loses. Distance to the next gate breaks ties. Keep qualifying until you're the last wizard standing.
 
-**Shattered Archive** is now a two-storey combat library. Look for the floating book above the split reading room. Cross a lower bridge for a quick fight, take the side ramps up to the galleries, or fight through the stacks and flank around the ends. Destroying a bridge on one floor leaves the other floor open.
+In **Shattered Archive**, look for the floating book above the split reading room. Cross a lower bridge for a quick fight, take the side ramps up to the galleries, or fight through the stacks and flank around the ends. Destroying a bridge on one floor leaves the other floor open.
 
 **Crown Splitter** now requires a killing headshot. A rapid multi-kill takes priority. Headshots still deal 1.5× damage.
 
@@ -59,7 +68,7 @@ Changing modes recalls the last arena you chose for each one. Match reports and 
 
 ## Crown of Madness and Team Deathmatch
 
-Everyone should run the launcher before joining. All ten arenas support these three modes in **Practice** and **Host game**.
+Everyone should run the launcher before joining. All eleven combat arenas support these three modes in **Practice** and **Host game**.
 
 - **Crown of Madness** starts with one wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
 - **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. Put at least one wizard on each side. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
@@ -155,7 +164,9 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 Choose your arena and mode in **Practice** or **Host game**.
 
 - **Gilded Ring** has six entrances to the centre, three Soul Chain rings, breakable walls and a clear outer circuit.
-- **Twin Keeps** has mirrored team bases, four Soul Chain rings, four jump pads, two raised flanks and a collapsible crossing.
+- **Twin Keeps** has mirrored team bases, six Soul Chain rings, four jump pads, two raised flanks and a collapsible crossing.
+- **Stormglass** has two side halls, stained-glass shortcuts and a raised circuit with two breakable bridges.
+- **Shattered Archive** connects the reading room, galleries and Scriptorium with six jump pads and four ramps.
 - **Castle** has a library, dungeon, chapel, high bell tower and fifteen Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
