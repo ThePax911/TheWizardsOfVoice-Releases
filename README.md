@@ -2,7 +2,19 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. **Customise your wizard** sets your four spells and avatar.
+Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
+
+## The Wizard's Wardrobe
+
+Pick **Outfit I**, **II** or **III**. Use the arrows to change the wizard, eyes, hat and staff. Try **Randomise** for a surprise or **Reset** to get the selected wizard's original gear and colours back.
+
+Drag your wizard to turn, scroll to zoom, or press **Spin** to rotate automatically. **Face** shows the eyes and hat together. **Staff** shows the staff head on its own. **Full** returns to the complete outfit.
+
+Choose **Robe**, **Trim**, **Eyes** or **Crystal**, then drag around the wheel. The vertical bar adjusts brightness. You can also click a swatch or enter a six-digit hex colour. Trim colours the metal fittings too.
+
+**Save & equip** saves all three outfits on this computer and wears the selected one. **Discard** or Escape cancels the edits. Your friends see the equipped outfit. Your own sleeve and staff match it. You can switch spellbooks without changing your saved look.
+
+Storm briefly lights the target with electric arcs. Gust sends a twisting funnel forward. Turn on **Low flash** in Options to skip these effects and start the preview with rotation paused.
 
 ## Explore Castle
 
@@ -107,7 +119,7 @@ Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
 ## Choose a wizard
 
-Select **Customise your wizard** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. Press the arrow beside any slot to choose from 18 spells. Picking an equipped spell swaps the slots. Use **Avatar** to cycle the three looks independently of your spells, then press **Equip wizard**. Your choices are saved on this computer.
+Select **Spellbook** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. Press the arrow beside any slot to choose from 18 spells. Picking an equipped spell swaps the slots. Use **Wardrobe** to change your appearance, then press **Equip wizard**. Your choices are saved on this computer.
 
 ## Create or join a lobby
 
@@ -155,7 +167,7 @@ Hold **Tab** to see ping to the host. The number beside **Jitter** shows how muc
 
 ## Combat feedback
 
-Gold hit marks show damage dealt. A heavy hit makes the target flinch and adds a low thump. A glass chime and red KO mark an elimination. A cyan ripple and parry sound indicate a block. When you take damage, the amber part of your health bar shows how much you just lost. Curved indicators point toward the attacker. The feed at the top right shows the caster, spell icon and defeated wizard. **Shake** can be disabled independently, and **Low flash** also disables shake.
+Gold hit marks show damage dealt. A heavy hit makes the target flinch and adds a low thump. A metallic ring and red KO mark an elimination. A cyan ripple and parry sound indicate a block. When you take damage, the amber part of your health bar shows how much you just lost. Curved indicators point toward the attacker. The feed at the top right shows the caster, spell icon and defeated wizard. **Shake** can be disabled independently, and **Low flash** also disables shake.
 
 ## Options
 
