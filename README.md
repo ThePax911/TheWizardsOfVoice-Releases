@@ -4,6 +4,16 @@
 
 Choose **Multiplayer** to host, join or find a Steam game. Choose **Practice** to try spells and arenas solo. **Customise your wizard** sets your four spells and avatar.
 
+## Explore Castle
+
+Select **Practice → Castle** and set bots to zero for a tour. The name under the top left of your screen tells you where you are. In multiplayer, choose Castle when hosting a custom game.
+
+**Aim at a turquoise ring and press F** to use the Soul Chain. It pulls you up to 23 metres, works in midair and recharges in three seconds. Keep moving as the chain releases. You can cast on the way up. Walls stop you and Torsion interrupts a pull. The chain is a Castle movement action available even in voice-only games.
+
+- Cross the **ramparts** or knock out a gold-marked span. The outer launch pads bring you back up from the graveyard.
+- Climb the west ramps into the **Grand library**. Break through the shelves or drop down the central opening into the **Dungeon**. Break the wooden gates, or ride the pad up through the opening.
+- Follow the red carpet through the **Rose chapel** above the eastern crypt. Climb the raised walk to the **Bell tower** for a view of the courtyard. Two pads in the lower court also reach the tower.
+
 ## Turn a spell around
 
 Cast **Ward** just before impact. The gold shield returns direct attacks for the first **0.45 seconds**. The shield then turns turquoise and continues blocking until 2.25 seconds have elapsed. Ward has a 7.5 second cooldown. Use the gold bar under your crosshair to learn the timing.
@@ -38,6 +48,7 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 
 Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Multiplayer → Host / Custom game**.
 
+- **Castle** has a library, dungeon, chapel, high bell tower and eleven Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
 - **Sunforge** has two long balconies, six jump pads and a raised central platform. Watch the crossfire when you climb the last ramp.
 - **The Ossuary** and **Ember Keep** are smaller arenas with pillars, narrow sightlines and breakable cover.
