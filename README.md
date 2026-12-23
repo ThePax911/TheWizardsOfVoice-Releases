@@ -4,6 +4,20 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.17.0 · Crown of Madness
+
+Everyone should run the launcher before joining. All five arenas support three modes in **Practice** and **Host game**.
+
+- **Crown of Madness** starts with one random wearer. Follow the gold arrow and silhouette, even through walls. Kill the wearer to steal the crown. The first wizard to wear it for **90 seconds in total** wins by default. You keep every second when someone steals it. Press **Tab** to see the standings.
+- **Team Deathmatch** splits the lobby into Azure and Ruby. The host can click any wizard’s team in the lobby to move them, including bots. Put at least one wizard on each side. Enemy kills count toward one shared team target. Friendly fire starts off. With it on, a team kill costs one team point, down to zero.
+- **Free for all** is the original race to the kill limit. Pick it with zero bots in Practice to explore alone.
+
+**How long can you keep the crown?** It gains velvet and a sapphire after two seconds, wings at four and three orbiting crowns at six. At nine seconds a tiny crowned chicken takes the throne. Each steal restarts the show. The crown is cosmetic and your hitbox stays the same.
+
+Try **Practice → Crown of Madness → Castle** with five bots. Aster pushes close with Fireball and Nova, Briar drains and heals, Cirrus watches long sightlines with Rail Spike, Dusk rushes in with Haste and Gust, and Echo calls down Meteor. They chase the wearer and try to keep their distance when crowned.
+
+**Match history → Compare rounds → All modes** cycles through FFA, Crown and Teams. Crown reports show total seconds and longest reign. Team victories count for every teammate. Older rounds still appear under FFA.
+
 ## Breach and Fall
 
 Look for **gold diamonds** on the two side posts of a wall or on a banded stone column.
@@ -41,7 +55,7 @@ Storm briefly lights the target with electric arcs. Gust sends a twisting funnel
 
 ## Explore Castle
 
-Select **Practice → Castle** and set bots to zero for a tour. The name under the top left of your screen tells you where you are. In multiplayer, choose Castle when hosting a custom game.
+Select **Practice → Free for all → Castle** and set bots to zero for a tour. The name under the top left of your screen tells you where you are. In multiplayer, choose Castle when hosting a custom game.
 
 **Aim at a turquoise ring within 23 metres.** Soul Chain works in midair and recharges in three seconds. You can cast during the ride, even in voice-only games. Walls stop the chain. Torsion and knockback interrupt it.
 
@@ -85,7 +99,7 @@ Reports contain display names, match settings, UTC start time, spellbooks and co
 
 ## Choose an arena
 
-Every arena is a free-for-all. The first wizard to reach the score limit wins. Choose your arena and rules in **Practice** or **Host game**.
+Choose your arena and mode in **Practice** or **Host game**.
 
 - **Castle** has a library, dungeon, chapel, high bell tower and fifteen Soul Chain rings.
 - **Starwell** has four moonlit bridges over a lower court. Start on the high crossing, drop into cover and take a ramp or one of four jump pads back up.
@@ -94,15 +108,15 @@ Every arena is a free-for-all. The first wizard to reach the score limit wins. C
 
 ## Set up a custom game
 
-1. Select **Host game** and choose an arena.
-2. Pick **0–5 bots**, **1–50 kills to win** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
+1. Select **Host game** and choose a mode and arena.
+2. Pick **0–5 bots**, a target of **1–50 kills** or **10–180 crown seconds** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
 3. Keep **Internet code** for direct play with friends, or pick **LAN** on a shared network. **Steam** offers **Invite only**, **Friends** and **Public**. Public games appear under **Join game → Public games**.
 4. Select **Casting** to switch between voice plus keys and **Voice only**. Voice only disables manual spell buttons for every human player. Bots still cast. Each player must enable recognition with **M** or **Enable voice casting**. Open mic chat stays separate.
 5. Choose **Create lobby code**, **Host on LAN** or **Host on Steam**. Once guests are ready, select **Start match**.
 
 ## Practice
 
-Choose **Practice** and select zero bots for a quiet arena or up to five opponents. Use **Edit wizard** to pick a spellbook and avatar. During play, press **Escape**, choose **Swap 1–4**, select a spell and resume. Your loadout and voice commands update without restarting. Swapping during a round is limited to practice.
+Choose **Practice** and select up to five bots. Crown and Teams need at least one. Free for all allows zero for a quiet arena. Use **Edit wizard** to pick a spellbook and avatar. During play, press **Escape**, choose **Swap 1–4**, select a spell and resume. Your loadout and voice commands update without restarting. Swapping during a round is limited to practice.
 
 ## Movement
 
@@ -114,7 +128,7 @@ Choose **Practice** and select zero bots for a quiet arena or up to five opponen
 
 ## Arena herald
 
-Aim for the head with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Ember, a Volley bolt or the first hit of Storm to earn **Crown Splitter**. Both targets of a Rail Spike can qualify, and a Ricochet can score after a bounce. Only the shooter hears this call. Splash damage and blocked hits don't count. Headshots keep the spell's normal damage.
+Aim for the head with **Laser**, **Rail Spike**, **Ricochet**, Frost Lance, Ember, a Volley bolt or the first hit of Storm to earn **Crown Splitter**. Both targets of a Rail Spike can qualify, and a Ricochet can score after a bounce. Only the shooter hears this call. Splash damage and blocked hits don't count. Direct headshots deal **1.5× damage**, rounded to the nearest point. Laser hits for 48 and Rail Spike for 83. Storm’s secondary arc keeps its normal damage.
 
 Everyone hears **First Offering** for the first elimination, unless a headshot takes priority. Chain eliminations within 5.5 seconds of the previous kill without dying. The herald calls **Double Banishment**, **Triple Banishment**, **Arcane Massacre** and **Archmage** for two through five kills. One blast can earn several kills. Only its highest award plays.
 
@@ -169,7 +183,7 @@ For computers on the same network, select **Host game → LAN → Host on LAN**.
 
 ### Start a match
 
-The host cycles through all four maps using **Map**. Use − and + to set the target from 1 to 50 kills, or click the target to cycle through 3, 5 and 10. Guests select **Ready up**. Changing maps, bots or the score limit clears guest readiness. Once all guests are ready, the host selects **Start match**.
+The host cycles through all five maps using **Map**. Use − and + to adjust the target, or click the target to cycle through 3, 5 and 10 kills or 60, 90 and 120 crown seconds. Guests select **Ready up**. Changing maps, teams, bots or the target clears guest readiness. Once all guests are ready, the host selects **Start match**.
 
 The lobby closes to new arrivals during a match. The host can press Escape and select **Return everyone to lobby** to let more people join. After a win the host can choose a rematch or reopen the lobby.
 
