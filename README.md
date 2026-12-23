@@ -55,7 +55,7 @@ Select **Practice → Castle** and set bots to zero for a tour. The name under t
 
 Cast **Ward** just before impact. The gold shield returns direct attacks for the first **0.45 seconds**. The shield then turns turquoise and continues blocking until 2.25 seconds have elapsed. Ward has a 7.5 second cooldown. Use the gold bar under your crosshair to learn the timing.
 
-- Ember, Fireball and Volley turn turquoise and fly towards the attacker's position. You can dodge a return. A second Ward absorbs it.
+- Ember, Fireball and Volley turn turquoise and fly towards the attacker's position. Watch for Fireball's new turquoise trail starting at the point of reflection. You can dodge a return. A second Ward absorbs it.
 - Frost Lance, Storm's main strike, Siphon, Laser, Rail Spike, Ricochet, Torsion and Big Head send a body shot back. Cover or a third player can intercept it. Gust, Nova, splash damage and secondary Storm arcs are blocked.
 - **Meteor** can be stolen at impact. The nearest wizard in the blast with a fresh Ward cancels the blast and marks the original caster's position. The new strike gives another 0.9 seconds to escape.
 - The defender earns any damage and kills from the return. Check Ward in the Spells tab for those totals.
