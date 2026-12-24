@@ -4,6 +4,12 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.34.4 · Arena floors
+
+All 14 maps have new floor patterns, including both race courses. Look for riveted iron over the potion rivers, parquet under Castle’s library shelves and an engraved dial around the centre of Ashen Dial. Pentagrams mark just three spots across Sunforge and Alchemist’s Foundry. The map picker, loading screens and overhead plans show the updated arenas.
+
+The score counter has a single gold border that follows the panel at every HUD scale. Map layouts, collision and spell balance are unchanged.
+
 ## v0.34.3 · Arena ambience
 
 The original music plays alongside six new ambient loops in the combat arenas. Listen as you step into Castle’s library, climb to the top of Shattered Archive or approach the potion rivers in Alchemist’s Foundry. The new sounds fade back during fights, voice chat and herald calls.
