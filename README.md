@@ -4,6 +4,12 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.31.1 · Vesper Gallery
+
+- The main menu, join screen and lobby now share a moonlit castle gallery. Your wizard keeps the gear and colors you picked. The rest of the lineup appears over the next few frames.
+- When a host changes maps, guests see the new map card immediately. The game builds the chosen arena under the match loading screen if needed. Everyone still waits for the other players to finish loading.
+- **Low flash** keeps the room still. Your HUD, crosshair and widescreen settings carry over.
+
 ## v0.31.0 · The Arcane Interface
 
 Open **Options → HUD & crosshair** from the main menu, lobby or pause menu. The preview shows your crosshair against the selected arena. Your choices are saved on this PC.
