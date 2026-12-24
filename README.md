@@ -4,6 +4,13 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.35.0 · Last Rites
+
+- **Ricochet** deals 40 damage, can bank three times and has a more forgiving body hit on every leg. Headshots still need a precise hit. The whole path shares a 72 m range. Breakable cover absorbs the shot.
+- **Rail Spike** deals 52 damage and 78 on a headshot. Laser and Rail keep their fast timing. Two body hits leave a full-health wizard at 16 HP. A headshot with either spell can finish the combo.
+- **Castle** has two new passages through the library stacks. Each lower wing now has a health flask. Follow the rose arrows through the crypt to launch through the chapel floor, or use the new Soul Chain ring. Domination now visits the crypt as well as the dungeon. The old library shaft and bell tower routes are still open.
+- **Defeated wizards** tumble with jointed limbs. Fire leaves smouldering robes, frost makes a statue that shatters, and lightning, drains and Laser each leave different traces. Heavy physical headshots can still tear a wizard apart. Disable Gore to replace the bodies with spell-coloured bursts. Reduced Effects tones down particles and flashes.
+
 ## v0.34.4 · Arena floors
 
 All 14 maps have new floor patterns, including both race courses. Look for riveted iron over the potion rivers, parquet under Castle’s library shelves and an engraved dial around the centre of Ashen Dial. Pentagrams mark just three spots across Sunforge and Alchemist’s Foundry. The map picker, loading screens and overhead plans show the updated arenas.
