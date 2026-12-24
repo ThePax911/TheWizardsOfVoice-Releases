@@ -411,12 +411,12 @@ Fire spells leave cooling scorch marks. The marks and debris are harmless. Broke
 ## Install and update
 
 1. Save **WizardsLauncher.exe** somewhere you can find it again.
-2. Open it to download the game, then select **Play**. No GitHub account or sign-in is needed.
+2. Open it and select **Play**. New players download the full game. If you already use the public launcher, keep it and your shortcut. From v0.38.2, the installer reuses verified files from earlier versions and starts the game automatically. You only download the cinematic again if it changes or needs repair. No GitHub account is needed.
 3. Open the same launcher each time you play. It checks for updates and installs new game versions automatically. If the check fails, you can launch your existing installation offline.
 
 If you used the original private launcher, download this one once. It will find your existing installation and settings.
 
-**[Standalone Windows ZIP](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/TheWizardsOfVoice-win64.zip)** is also available. Extract all five files into the same folder and run **The Wizards of Voice.exe**. Standalone players need to download new versions manually.
+**[Standalone Windows ZIP](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/TheWizardsOfVoice-portable-win64.zip)** is also available. Extract all five files into the same folder and run **The Wizards of Voice.exe**. Standalone players need to download new versions manually. The smaller ZIP is the automatic installer for existing launchers.
 
 Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
