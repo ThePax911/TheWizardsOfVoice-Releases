@@ -4,6 +4,15 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.30.0 · A Running Start
+
+**Run the launcher on every PC before joining.** Both sides need the new multiplayer protocol.
+
+- The startup screen appears while the game loads. Each round opens with the arena, mode and objective. The host waits for every wizard to finish rendering their spawn. The match clock, bots, controls and spawn protection stay paused during this wait. A failed start returns the party to the lobby. The host can also press **Esc** while waiting to return everyone to the lobby.
+- Movement corrections now use the input the host processed. Turning, jumping and swinging should feel steadier on a guest PC.
+- The HUD has larger spell labels and cooldowns, more legible nameplates and stronger contrast over bright backgrounds. Free for all shows your score next to the leading score.
+- **Match report → Timings** now separates the slowest frame in the opening five seconds from the slowest later frame. It also shows when frame and network delays peaked. Times are local to the PC that recorded the match. The waiting figure covers spawn preparation and waiting for other players. The arena build time is shown separately.
+
 ## v0.29.0 · The Human Element
 
 **Run the launcher on every PC before joining.** This build changes how match reports travel between players.
