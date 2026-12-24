@@ -4,13 +4,22 @@
 
 Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.31.0 · The Arcane Interface
+
+Open **Options → HUD & crosshair** from the main menu, lobby or pause menu. The preview shows your crosshair against the selected arena. Your choices are saved on this PC.
+
+- Pick **Cross**, **Dot**, **Circle**, **Diamond**, **Chevron** or **Off**. Try a swatch or click the last color box to pick your own. Adjust size, gap, thickness, opacity, outline and center dot where available. **Restore defaults** resets this page.
+- **Runic** shows health, four spell icons and their cooldown rings. In free for all, the top score shows your kills and the match target. **Competitive** hides spell labels and key hints. Voice-only rounds keep the spell names visible. **Tab** shows the scoreboard.
+- Set **HUD scale** from 75% to 125% without resizing the crosshair. Press **F11** for fullscreen. Wider displays reveal more of the arena on both sides. **Centered HUD** keeps health and voice indicators within the central 16:9 area. **Edge HUD** moves them to the outer edges. Both keep the crosshair centered.
+- **Spellbook** lets you preview an equipped spell and read its tip. Use the arrow next to a spell to replace it. The hall shows your equipped wizard, and the lobby displays the lineup alongside the map and match rules.
+
 ## v0.30.0 · A Running Start
 
 **Run the launcher on every PC before joining.** Both sides need the new multiplayer protocol.
 
 - The startup screen appears while the game loads. Each round opens with the arena, mode and objective. The host waits for every wizard to finish rendering their spawn. The match clock, bots, controls and spawn protection stay paused during this wait. A failed start returns the party to the lobby. The host can also press **Esc** while waiting to return everyone to the lobby.
 - Movement corrections now use the input the host processed. Turning, jumping and swinging should feel steadier on a guest PC.
-- The HUD has larger spell labels and cooldowns, more legible nameplates and stronger contrast over bright backgrounds. Free for all shows your score next to the leading score.
+- Nameplates have stronger contrast over bright backgrounds.
 - **Match report → Timings** now separates the slowest frame in the opening five seconds from the slowest later frame. It also shows when frame and network delays peaked. Times are local to the PC that recorded the match. The waiting figure covers spawn preparation and waiting for other players. The arena build time is shown separately.
 
 ## v0.29.0 · The Human Element
