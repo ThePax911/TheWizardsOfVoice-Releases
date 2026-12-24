@@ -4,6 +4,16 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.34.0 · The Alchemist’s Gambit
+
+**Update every player before opening a Steam lobby.**
+
+- Select **Wizard & spellbook** in the lobby or on the results screen. Choose a class or use **›** to swap a spell. Choose **Wardrobe → Save outfit**, then **Equip for next match** to confirm both. Guests need to ready up again in the lobby. Confirm before the host starts the rematch. Race still disables casting and Roulette still deals its own spells.
+- Both colours in **Alchemist’s Foundry** roll the same six possibilities. You surface on the nearest bank with Haste, Ward, Overpower, slow movement, a big head or a short spell cooldown. The next six seconds still give you a way out, with no extra roll. Lifts now nudge you clear when they descend. Kegs and valves can still kill you.
+- Foundry is 68 × 48 metres. Four ramps and two lifts connect the floor with the side galleries. Chain two pad jumps to reach the upper circuit and its Ward pickups. Domination moves between all three heights. Use the screens to break long shots.
+- Blood Cathedral has two new choir crossings. Shattered Archive has two extra gallery ramps and clear Soul Chain rings. Castle keeps its layout, with rebuilt, double-sided bookshelves in the library.
+- All 14 maps have refreshed scenery, lighting or sky detail. Look for the distillery above the potion grates, the Cathedral’s rose windows, bronze diving platforms in Gilded Ring and marked landing corners on both race courses. Turn on **Options → Low flash** to switch off ambient particles.
+
 ## v0.33.0 · The Arcane Arms Race
 
 **Update everyone before joining a Steam match.** Open **Practice → Bot series** to watch five God Level wizards play ten or fifty rounds, first to 30. Primordials are enabled. The ten arenas repeat once per circuit, starting with Castle. Your usual practice settings stay intact.
@@ -11,7 +21,7 @@ For multiplayer, sign in to Steam and choose **Host game → Invite only → Hos
 - Click to switch bots and scroll to zoom. Press F7 to see their decisions. Each arena loads automatically after seven seconds. **Match report** and **Series so far** pause the countdown. You can also advance immediately.
 - The most round wins takes the series. Equal win totals share the title. Open **Series results** to view the standings and compare arenas, spells, damage and combos. **Combos** ranks linked hits by finishing blows. Both spells must damage the same target within three seconds in the same lives. Other players can contribute damage. A high finish percentage can come from very few hits.
 - The series stays out of your personal match history. With local saving on, the final round writes a CSV export under the playtests folder. Check `balance.csv`, `standings.csv` and `god_combos.csv`. With saving off or before leaving a partial series, use **Export rounds CSV** in the series report to keep the results.
-- Rail Spike recharges in 4.25 s. Ember travels at 40 m/s with a 0.30 m collision radius and a 3.6 m blast. Direct damage remains 34. Bots check landings before they blink or hop and steer away from broken crossings, lava and gaps.
+- Rail Spike recharges in 4.25 s. Ember travels at 40 m/s with a 0.30 m collision radius and a 3.6 m blast. Direct damage remains 34. Bots check landings before they blink or hop and steer away from broken crossings, potion pits and gaps.
 - After a death the recap shows where your HP went across the entire life, including hits before your last three contacts. Healing can push that total above 100.
 
 ## v0.32.0 · God Level
@@ -122,7 +132,7 @@ Bots can take pickups. Watch for a gold ring around a powered wizard’s staff. 
 
 ### Bot movement
 
-Racers now line up with slopes before jumping, brake into corners and use different lines through the gates. Watch the finishers turn back towards the field. In combat, bots check the landing and the space beyond it before chaining jumps. They also counter-steer near the Archive chasm and Foundry lava.
+Racers now line up with slopes before jumping, brake into corners and use different lines through the gates. Watch the finishers turn back towards the field. In combat, bots check the landing and the space beyond it before chaining jumps. They also counter-steer near the Archive chasm and Foundry pools.
 
 ## v0.25.0 · Open Lobbies
 
@@ -187,7 +197,7 @@ In **Shattered Archive**, look for the floating book above the split reading roo
 ### Other arenas
 
 - **Blood Cathedral** has stained-glass walls you can shoot through, side galleries and three hanging chandeliers. Shoot one down and get outside the warning circle.
-- **Alchemist’s Foundry** has molten channels, lifts and launch pads. Shoot valves to launch rivals or hit a banded keg for a heavier blast. A wizard who knocks someone into a hazard gets up to four seconds of kill credit.
+- **Alchemist’s Foundry** has potion channels, lifts and launch pads. Shoot valves to launch rivals or hit a banded keg for a heavier blast. A wizard who knocks someone into a hazard gets up to four seconds of kill credit.
 
 After a standalone combat match, choose one of three arenas before the host selects **Play again**. Change your vote any time. The host breaks a tie if their pick is tied for first. With no votes the map stays the same. Race rematches stay on the chosen track.
 
