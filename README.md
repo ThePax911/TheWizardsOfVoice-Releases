@@ -2,7 +2,17 @@
 
 **[Download the Windows launcher](https://github.com/ThePax911/TheWizardsOfVoice-Releases/releases/latest/download/WizardsLauncher.exe)**
 
-Select **Host game → Create lobby code** and send the code to your friends. They can paste it directly into **Join game**. Choose **Practice** to try spells and arenas solo. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
+For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
+
+## v0.32.0 · God Level
+
+**Run the launcher on every PC before playing together.** Steam now handles all multiplayer hosting, browsing, invitations and reconnects. The launcher and offline Practice still work without Steam.
+
+- **God Level** is the fifth difficulty, just past Archmage. Try five bots in Practice. They have all 18 regular spells at once, rapidly chain attacks, and try new follow-ups on the same target. Enable Primordial magic to give them all nine hidden spells on the shared cooldown. In Roulette they keep their arsenal and still need a joke finisher. Race stays movement-only.
+- **Practice → Watch bots** starts a local match without taking a player slot. Left click or Space follows the next bot, right click goes back, and the wheel zooms. The camera switches when a bot dies. Hold Tab for scores, press F7 for combat decisions or Esc to pause. Spectating uses at least two bots and balances both sides in Teams.
+- To look for a powerful chain, open **Match history**, select a round and export it. Open `god_combos.csv` to see links pooled across God Level bots, sorted by finishing blows. For the individual wizard and map, check `pairs.csv`. A link requires two different damaging spells to hit the same opponent within three seconds in the same lives. A kill means the second cast finished them. Check the number of links before trusting a high kill rate. Healing, setup casts without damage and missed follow-ups are outside that count.
+- **Ember** flies faster with a larger contact area and wider splash. **Volley** is faster with a tighter spread. **Fireball** closes the gap faster. **Meteor** lands after 0.68 seconds with a 4.6 m radius and 22 m reach. Laser keeps its damage and cooldown.
+- Try the upper cuts on Starwell, the archive reading balconies, Foundry’s narrow service crossings and the gold jump line beside the bent beams on both race courses. Every map has a new 1440p loading image. Castle keeps its layout.
 
 ## v0.31.1 · Vesper Gallery
 
@@ -64,7 +74,7 @@ The host shares completed human race paths and times with everyone in that match
 
 In **Host game** and **Practice**, use the mouse wheel or drag the scrollbar to browse the map previews. Click a map to select it. Each game mode remembers its own choice.
 
-Hosts can open **Choose map** in a waiting lobby. Click a new map to switch immediately. The room code, teams and rules stay the same. Guests must ready up again after a change. Press **Esc** or **Cancel** to close the picker without changing anything.
+Hosts can open **Choose map** in a waiting lobby. Click a new map to switch immediately. The Steam lobby ID, teams and rules stay the same. Guests must ready up again after a change. Press **Esc** or **Cancel** to close the picker without changing anything.
 
 ## Hidden Incantations
 
@@ -108,8 +118,8 @@ Racers now line up with slopes before jumping, brake into corners and use differ
 
 Run the launcher on every PC before you play together. The new lobby rules require the same version.
 
-- **Lobby browser** on the main menu lists open **Internet** and **Steam** games in separate tabs. Filter by mode, check the arena, target, casting rules and bots, then select **Join**. The count out of six shows human players. Joining a full roster replaces a bot.
-- **Host game → Internet code** starts on **Code only**. Choose **Public lobby → Host public game** to share the code with everyone browsing. Internet games connect directly and can reveal your IP address to other players. Use Steam for relayed play.
+- **Lobby browser** lists public Steam rooms running a compatible version. Filter by mode, check the arena, target, casting rules and bots, then select **Join**. The count out of six shows human players. Joining a full roster replaces a bot.
+- **Host game** starts on **Invite only**. Choose **Friends** for Steam friends or **Public** to appear in the browser.
 - **Switch modes in the lobby** with the seven buttons above the roster. The host keeps the group and code together. Guests must ready up again. Race disables spells. Returning from Spell Roulette restores everyone's chosen spellbook.
 - During a match the room leaves the browser. The host can use **Return everyone to lobby** to change modes and reopen the room. Listings can take a few seconds to appear or clear. Use **Refresh** if a game has just closed.
 
@@ -179,14 +189,15 @@ New modes include an objective score in match reports and players.csv. It counts
 
 Try **Practice → Crown → Gilded Ring** with **three Apprentice bots** and a **45-second target**. You start with the crown on Apprentice in Practice, including rematches. When someone steals it, follow the gold marker and watch their health. Cut across the centre to intercept them on the outer track.
 
-Click the **AI** button beside Bots in Practice or Host game to cycle through four difficulties. Hosts can also change it beside the lobby roster. The setting applies to all bots. It changes aim, reactions, movement and casting frequency. Every wizard keeps the same health, hitbox and spell damage.
+Click the **AI** button beside Bots in Practice or Host game to cycle through five difficulties. Hosts can also change it beside the lobby roster. The setting applies to all bots. It changes aim, reactions, movement and casting frequency. Every wizard keeps the same health, hitbox and spell damage.
 
 | Bot difficulty | Maximum bots hunting the wearer | What to expect |
 |---|---|---|
 | Apprentice | 1 | Slower reactions, wider misses and less dodging |
 | Adept | 2 | Faster casting and some projectile leading |
 | Expert | 3 | More evasive movement and deliberate headshots |
-| Archmage | 5 | Full pursuit, tight aim and the fastest reactions |
+| Archmage | 5 | Full pursuit and tight aim |
+| God Level | 5 | Rapid combinations from every enabled spell |
 
 Other bots fight each other or nearby rivals. Stray spells and explosions can still hit the wearer. Human opponents can always join the chase. Multiplayer uses a random starting wearer at every difficulty.
 
@@ -263,7 +274,7 @@ Cast **Ward** just before impact. The gold shield returns direct attacks for the
 
 - Ember, Fireball and Volley turn turquoise and fly towards the attacker's position. Watch for Fireball's new turquoise trail starting at the point of reflection. You can dodge a return. A second Ward absorbs it.
 - Frost Lance, Storm's main strike, Siphon, Laser, Rail Spike, Ricochet, Torsion and Big Head send a body shot back. Cover or a third player can intercept it. Gust, Nova, splash damage and secondary Storm arcs are blocked.
-- **Meteor** can be stolen at impact. The nearest wizard in the blast with a fresh Ward cancels the blast and marks the original caster's position. The new strike gives another 0.9 seconds to escape.
+- **Meteor** can be stolen at impact. The nearest wizard in the blast with a fresh Ward cancels the blast and marks the original caster's position. The new strike gives another 0.68 seconds to escape.
 - The defender earns any damage and kills from the return. Check Ward in the Spells tab for those totals.
 
 During respawn, **Last hits** shows the last three contacts of that life. Read from top to bottom. The last row is lethal. HEAD means a headshot, RETURN means a reflected spell, BLOCK means a shield stopped the hit and PARRY means you sent it back. Consecutive pellets from the same Volley share a row. The final victim also gets a recap beside the scoreboard.
@@ -304,9 +315,9 @@ Choose your arena and mode in **Practice** or **Host game**.
 
 1. Select **Host game** and choose a mode and arena.
 2. Pick **0–5 bots**, a target of **1–50 kills** or **10–180 crown seconds** and a **1–8 second respawn delay**. People joining a full lobby replace bots. A rematch keeps your rules and resets scores.
-3. Keep **Internet code → Code only** for direct play with friends, or pick **LAN** on a shared network. **Steam** offers **Invite only**, **Friends** and **Public**. To find a public room, choose **Lobby browser → Internet** or **Lobby browser → Steam**.
+3. Choose **Invite only**, **Friends** or **Public**. Find public rooms in **Lobby browser**.
 4. Select **Casting** to switch between voice plus keys and **Voice only**. Voice only disables manual spell buttons for every human player. Bots still cast. Each player must enable recognition with **M** or **Enable voice casting**. Open mic chat stays separate.
-5. Choose **Create lobby code**, **Host on LAN** or **Host on Steam**. Once guests are ready, select **Start match**.
+5. Select **Host on Steam**. Once guests are ready, select **Start match**.
 
 ## Practice
 
@@ -356,24 +367,13 @@ Select **Spellbook** on the title screen. Arcanist equips Ember, Frost Lance, Wa
 
 ## Create or join a lobby
 
-Everyone should run the launcher before playing. Two to six wizards can play. **Join game** recognises Internet codes, Steam codes and LAN addresses automatically.
+Everyone should run the launcher before playing. Two to six wizards can play together on Steam.
 
-### Internet with a room code
+### Steam invitations and lobby IDs
 
-1. The host chooses **Host game → Create lobby code** and selects **Copy lobby code**. Share the eight characters privately with friends.
-2. Guests choose **Join game**, paste the code and select **Join lobby**. Capitalization, the dash and spaces are optional.
-
-No account, IP entry or router change is needed. Anyone with the code can try to join while the lobby is open. It expires when the host leaves. [Atyha](https://godotengine.org/asset-library/asset/5646) uses public signaling services to arrange a direct WebRTC connection. Peers can see each other’s network addresses. Play with trusted friends. If a network blocks direct connections or you want relayed play, use Steam.
-
-### Steam with invites or a code
-
-1. Sign in to Steam on each PC and keep the game open. For a private room, select **Host game → Steam → Invite only → Host on Steam**. Guests choose **Join game → Steam invites**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
-2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** code in **Join game** or find a public room in **Lobby browser → Steam**.
+1. Sign in to Steam on each PC and keep the game open. For a private room, select **Host game → Invite only → Host on Steam**. Guests choose **Join game → Steam invites**. First use downloads a verified 27 MB [GodotSteam add-on](https://codeberg.org/godotsteam/godotsteam/releases/tag/v4.24-gde) from Codeberg.
+2. The host chooses **Invite friends** and clicks **Invite** beside an online friend. Guests accept the invite in Steam, then select **Join lobby** in the game. Private Steam rooms need an invitation. For friends-only and public rooms, guests can paste the full **S-** lobby ID in **Join game** or find a public room in **Lobby browser**.
 3. Keep Steam running. This playtest uses Steam’s relay and [Valve’s shared sample App ID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar** until you exit the game. Launch **Wizard Tournament: Arcane Velocity** from its own launcher before accepting an invite.
-
-### LAN with a direct address
-
-For computers on the same network, select **Host game → LAN → Host on LAN**. The host uses **Copy address**. If several addresses are shown, choose the one on the same network with **Next address**. Guests paste it into **Join game** and select **Join lobby**. LAN uses UDP 28777.
 
 ### Start a match
 
@@ -383,7 +383,7 @@ The lobby closes to new arrivals during a match. The host can press Escape and s
 
 ### Lost a connection?
 
-If your connection drops during a match, use **Reconnect** on the title screen in the same running game. The host holds your seat for 45 seconds after detecting the disconnect. Rejoining restores your health, score and spellbook. The host needs to keep that round running. A closed host, rematch or reopened lobby ends the reservation. You can join a reopened lobby with its regular code.
+If your connection drops during a match, use **Reconnect** on the title screen in the same running game. The host holds your seat for 45 seconds after detecting the disconnect. Rejoining restores your health, score and spellbook. The host needs to keep that round running. A closed host, rematch or reopened lobby ends the reservation. Rejoin a reopened lobby with a fresh invitation or an eligible Steam lobby ID.
 
 Hold **Tab** to see ping to the host. The number beside **Jitter** shows how much that delay varies. A connection warning means that recent updates from the host are missing.
 
@@ -429,7 +429,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 
 | Say | Effect |
 | --- | --- |
-| Ember | Fast flaming bolt with 34 direct damage and a 2.8-metre blast |
+| Ember | Fast flaming bolt with 34 direct damage and a 3.25-metre blast |
 | Frost Lance | Instant ray with 38 damage and a slow |
 | Laser, Laser Beam or Sun Ray | Hit the first wizard instantly for 32 damage. Cooldown of 1.25 seconds |
 | Rail Spike, Rail or Spike | Pierce one wizard to hit a second in line for 55 damage each. Ward, spawn protection and cover stop the spike |
@@ -443,7 +443,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 | Siphon or Drain | Steal up to 24 health from a target within 18 metres |
 | Gust or Wind Blast | Launch rivals the farthest and deal 18 damage in a seven-metre cone |
 | Haste or Speed | Break roots, clear frost and move 55% faster for four seconds |
-| Meteor | Mark a spot within 18 metres. After 0.9 seconds, deal 58 damage and toss rivals high in a 3.75-metre radius |
+| Meteor | Mark a spot within 22 metres. After 0.68 seconds, deal 58 damage and toss rivals high in a 4.6-metre radius |
 | Fireball | Deal 52 direct damage with a 4.3-metre blast. Direct hits and close explosions launch rivals |
 | Testicular Torsion, Torsion or Twist | Deal 12 damage and root a target for 1.25 seconds. They can still aim and cast |
 | Big Head or Bobble Head | Deal 20 damage and enlarge a rival's head and hat for five seconds. Their hitbox stays the same |
