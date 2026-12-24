@@ -4,6 +4,16 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.36.0 · The Living Spellbook
+
+**Update everyone before playing together.** Open **Spellbook** and hover over a slot to watch your wizard demonstrate the spell. The examples slow down fast shots and shorten distances for readability. The figures underneath give the actual effects and cooldowns.
+
+- **Mirage** steps 3.1 m in your strafe direction (right by default). A double keeps running for 1.35 seconds and absorbs one direct shot. You can still be caught in an explosion.
+- **Backtrack** places a visible rune underfoot. Cast again within three seconds to return. Your health stays as it is. An occupied or destroyed landing spot blocks your return. The eight-second cooldown starts when you return or the rune expires.
+- **Updraft** lifts wizards within 2.8 m once each during a 0.64 second gust. Use it to reach a bridge or throw off a pursuer.
+- **Gravity Mine** marks a floor up to 18 m ahead. It arms after 0.65 seconds and disappears after eight seconds if unused. Entering its 3.2 m circle triggers five pulses of eight damage each, 0.4 seconds apart. Each opponent is stunned once for 0.6 seconds. Ward cannot block the pulses. Blink out during the stun or leave the circle to avoid later hits. The field ends after two seconds or when its caster dies.
+- Say the spell names, or try **Decoy**, **Recall**, **Wind Pillar** and **Gravity Trap**. All four are regular spells. God Level bots have all 22 regular spells and can use the nine hidden spells only when Primordial magic is enabled.
+
 ## v0.35.0 · Last Rites
 
 - **Ricochet** deals 40 damage, can bank three times and has a more forgiving body hit on every leg. Headshots still need a precise hit. The whole path shares a 72 m range. Breakable cover absorbs the shot.
@@ -57,7 +67,7 @@ The walkways in Alchemist’s Foundry and Sunforge and the race platforms in Gal
 
 **Run the launcher on every PC before playing together.** Steam now handles all multiplayer hosting, browsing, invitations and reconnects. The launcher and offline Practice still work without Steam.
 
-- **God Level** is the fifth difficulty, just past Archmage. Try five bots in Practice. They have all 18 regular spells at once, rapidly chain attacks, and try new follow-ups on the same target. Enable Primordial magic to give them all nine hidden spells on the shared cooldown. In Roulette they keep their arsenal and still need a joke finisher. Race stays movement-only.
+- **God Level** is the fifth difficulty, just past Archmage. Try five bots in Practice. They have all 22 regular spells at once, rapidly chain attacks, and try new follow-ups on the same target. Enable Primordial magic to give them all nine hidden spells on the shared cooldown. In Roulette they keep their arsenal and still need a joke finisher. Race stays movement-only.
 - **Practice → Watch bots** starts a local match without taking a player slot. Left click or Space follows the next bot, right click goes back, and the wheel zooms. The camera switches when a bot dies. Hold Tab for scores, press F7 for combat decisions or Esc to pause. Spectating uses at least two bots and balances both sides in Teams.
 - To look for a powerful chain, open **Match history**, select a round and export it. Open `god_combos.csv` to see links pooled across God Level bots, sorted by finishing blows. For the individual wizard and map, check `pairs.csv`. A link requires two different damaging spells to hit the same opponent within three seconds in the same lives. A kill means the second cast finished them. Check the number of links before trusting a high kill rate. Healing, setup casts without damage and missed follow-ups are outside that count.
 - **Ember** flies faster with a larger contact area and wider splash. **Volley** is faster with a tighter spread. **Fireball** closes the gap faster. **Meteor** lands after 0.68 seconds with a 4.6 m radius and 22 m reach. Laser keeps its damage and cooldown.
@@ -412,7 +422,7 @@ Use a 64-bit Windows PC with .NET Framework 4.8. Voice casting is optional.
 
 ## Choose a wizard
 
-Select **Spellbook** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. Press the arrow beside any slot to choose from 18 spells. Picking an equipped spell swaps the slots. Use **Wardrobe** to change your appearance, then press **Equip wizard**. Your choices are saved on this computer.
+Select **Spellbook** on the title screen. Arcanist equips Ember, Frost Lance, Ward and Blink. Pyromancer equips Fireball, Volley, Nova and Mend. Tempest equips Frost Lance, Storm, Mend and Blink. Press the arrow beside any slot to choose from 22 spells. Picking an equipped spell swaps the slots. Use **Wardrobe** to change your appearance, then press **Equip wizard**. Your choices are saved on this computer.
 
 ## Create or join a lobby
 
