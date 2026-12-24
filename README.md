@@ -4,6 +4,14 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.34.3 · Arena ambience
+
+The original music plays alongside six new ambient loops in the combat arenas. Listen as you step into Castle’s library, climb to the top of Shattered Archive or approach the potion rivers in Alchemist’s Foundry. The new sounds fade back during fights, voice chat and herald calls.
+
+Use **Options → Ambience & echo** to adjust the ambient layers. **Music** still controls the soundtrack separately. The menu and both race courses keep their previous audio.
+
+Ambience by CAPTNPHANTOM, from the PSX Ambient Pack. The game uses edited loops from Distant, Drift, Glow, Still and Veil.
+
 ## v0.34.2 · Potion rivers
 
 Waves in Alchemist’s Foundry roll from the grates towards the centre bridge. Use **Options → Low flash** for gentler waves and dimmer foam. The bridges are still safe. The waves leave movement and potion effects unchanged.
