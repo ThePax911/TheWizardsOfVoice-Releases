@@ -4,6 +4,16 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.33.0 · The Arcane Arms Race
+
+**Update everyone before joining a Steam match.** Open **Practice → Bot series** to watch five God Level wizards play ten or fifty rounds, first to 30. Primordials are enabled. The ten arenas repeat once per circuit, starting with Castle. Your usual practice settings stay intact.
+
+- Click to switch bots and scroll to zoom. Press F7 to see their decisions. Each arena loads automatically after seven seconds. **Match report** and **Series so far** pause the countdown. You can also advance immediately.
+- The most round wins takes the series. Equal win totals share the title. Open **Series results** to view the standings and compare arenas, spells, damage and combos. **Combos** ranks linked hits by finishing blows. Both spells must damage the same target within three seconds in the same lives. Other players can contribute damage. A high finish percentage can come from very few hits.
+- The series stays out of your personal match history. With local saving on, the final round writes a CSV export under the playtests folder. Check `balance.csv`, `standings.csv` and `god_combos.csv`. With saving off or before leaving a partial series, use **Export rounds CSV** in the series report to keep the results.
+- Rail Spike recharges in 4.25 s. Ember travels at 40 m/s with a 0.30 m collision radius and a 3.6 m blast. Direct damage remains 34. Bots check landings before they blink or hop and steer away from broken crossings, lava and gaps.
+- After a death the recap shows where your HP went across the entire life, including hits before your last three contacts. Healing can push that total above 100.
+
 ## v0.32.0 · God Level
 
 **Run the launcher on every PC before playing together.** Steam now handles all multiplayer hosting, browsing, invitations and reconnects. The launcher and offline Practice still work without Steam.
@@ -429,7 +439,7 @@ The listener focuses on your four equipped spells. **Fast** can cast from an ear
 
 | Say | Effect |
 | --- | --- |
-| Ember | Fast flaming bolt with 34 direct damage and a 3.25-metre blast |
+| Ember | Fast flaming bolt with 34 direct damage and a 3.6-metre blast |
 | Frost Lance | Instant ray with 38 damage and a slow |
 | Laser, Laser Beam or Sun Ray | Hit the first wizard instantly for 32 damage. Cooldown of 1.25 seconds |
 | Rail Spike, Rail or Spike | Pierce one wizard to hit a second in line for 55 damage each. Ward, spawn protection and cover stop the spike |
