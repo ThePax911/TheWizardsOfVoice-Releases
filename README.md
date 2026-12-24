@@ -4,6 +4,10 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.34.2 · Potion rivers
+
+Waves in Alchemist’s Foundry roll from the grates towards the centre bridge. Use **Options → Low flash** for gentler waves and dimmer foam. The bridges are still safe. The waves leave movement and potion effects unchanged.
+
 ## v0.34.1 · Floor mosaic
 
 The walkways in Alchemist’s Foundry and Sunforge and the race platforms in Gallows Run and Cinder Crucible now use a five-pointed pentagram mosaic. This is a visual update. The tiles have no gameplay effect.
