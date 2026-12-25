@@ -4,6 +4,16 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
+## v0.44.0 · Raid
+
+Update everyone through the launcher before joining. Select **Raid** on the main menu to play *The Glazier’s Vigil*. Choose **Play solo** or **Host on Steam** and invite up to two friends. The host can turn on **Companion** before starting to bring Sable along.
+
+- Stop the gold-robed scouts before they reach the alarm bells. Strike the generals to disrupt their orders.
+- Hold a gold circle for 1.5 seconds to open a gate or break a ritual anchor. You can rout the last two defenders by taking the circle. Gates save a checkpoint for this run.
+- Follow the crystal caves into Lantern Ward. The streets meet again in Cathedral Square. A passage under the blue rose connects the market lanes.
+- Break three anchors in two minutes, light the two Cathedral seals and defeat Sister Vitrine. A failed ritual returns you to the district checkpoint.
+- Friendly Team Deathmatch bots give you space and regroup after fights. Race is retired from the menus for now.
+
 ## v0.36.0 · The Living Spellbook
 
 **Update everyone before playing together.** Open **Spellbook** and hover over a slot to watch your wizard demonstrate the spell. The examples slow down fast shots and shorten distances for readability. The figures underneath give the actual effects and cooldowns.
