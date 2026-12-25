@@ -4,14 +4,16 @@
 
 For multiplayer, sign in to Steam and choose **Host game → Invite only → Host on Steam**. Select **Invite friends** in your lobby. Guests open **Join game → Steam invites**, accept in Steam and click **Join lobby**. For solo play, **Practice** works offline. Use **Spellbook** for your four spells and **Wardrobe** for your appearance.
 
-## v0.44.0 · Raid
+## v0.45.0 · Raid · The Blood Seraph
 
 Update everyone through the launcher before joining. Select **Raid** on the main menu to play *The Glazier’s Vigil*. Choose **Play solo** or **Host on Steam** and invite up to two friends. The host can turn on **Companion** before starting to bring Sable along.
 
 - Stop the gold-robed scouts before they reach the alarm bells. Strike the generals to disrupt their orders.
-- Hold a gold circle for 1.5 seconds to open a gate or break a ritual anchor. You can rout the last two defenders by taking the circle. Gates save a checkpoint for this run.
+- Kill the gold General and push past the last two guards, or clear the whole squad. Break three lines to charge the gate. Run straight through its glowing seal to breach it and save your progress for this run.
 - Follow the crystal caves into Lantern Ward. The streets meet again in Cathedral Square. A passage under the blue rose connects the market lanes.
-- Break three anchors in two minutes, light the two Cathedral seals and defeat Sister Vitrine. A failed ritual returns you to the district checkpoint.
+- Break the three anchors and breach the last gate in 2 minutes 45 seconds. A failed ritual returns you to the district checkpoint. Light the two Cathedral seals and defeat Sister Vitrine.
+- Jump over shallow ground attacks. When the blood crystal transforms Vitrine, jump the low wave, use the blue lanes for the high wave and step clear before they echo.
+- Choose **Raid report** after victory or open **Match history**. The death map tracks human players. **Cultist tactics** shows attacks, damage, kills and squad orders. Local saving also keeps the host’s unfinished run on return to the menu. Export CSV for exact positions, timing and attempt numbers.
 - Friendly Team Deathmatch bots give you space and regroup after fights. Race is retired from the menus for now.
 
 ## v0.36.0 · The Living Spellbook
